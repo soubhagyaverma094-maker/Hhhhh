@@ -1,0 +1,2328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAM HILTON — Tiles, Sanitaryware, Granite &amp; German Steel Doors</title>
+<meta name="description" content="Premium tiles, sanitaryware, granite, quartz and Hilton Germany galvanized steel doors. Trade pricing, site delivery, 10-year finish warranty.">
+<meta name="theme-color" content="#0B0C0E">
+<meta property="og:title" content="SAM HILTON — Surfaces &amp; Openings">
+<meta property="og:description" content="Tiles, sanitaryware, granite and German-engineered steel doors.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700;800&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Sam Hilton Door / One Click Enterprises","description":"Tiles, sanitaryware, granite, quartz and Hilton Germany steel doors.","address":{"@type":"PostalAddress","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"2140"}}
+</script>
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --kiln:#0B0C0E;
+  --kiln-2:#131518;
+  --kiln-3:#1B1E22;
+  --bisque:#F5F1EA;
+  --bisque-dim:#C8C2B8;
+  --hilton:#B8763A;
+  --hilton-lo:#8A5528;
+  --slate:#5E6B6F;
+  --brass:#C9A227;
+  --line:rgba(245,241,234,.10);
+  --line-2:rgba(245,241,234,.18);
+  --glass:rgba(245,241,234,.045);
+  --glass-2:rgba(245,241,234,.075);
+  --bg:var(--kiln);
+  --surf:var(--kiln-2);
+  --surf-2:var(--kiln-3);
+  --ink:var(--bisque);
+  --ink-dim:var(--bisque-dim);
+  --shadow-lift:0 24px 60px -20px rgba(0,0,0,.85);
+  --shadow-soft:0 2px 10px rgba(0,0,0,.35);
+  --r:14px; --r-lg:22px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease-io:cubic-bezier(.65,0,.35,1);
+  --nav-h:68px;
+  --maxw:1320px;
+}
+[data-theme="light"]{
+  --bg:#F5F1EA; --surf:#FFFFFF; --surf-2:#EFEAE1;
+  --ink:#131518; --ink-dim:#5E6B6F;
+  --line:rgba(19,21,24,.12); --line-2:rgba(19,21,24,.20);
+  --glass:rgba(19,21,24,.035); --glass-2:rgba(19,21,24,.06);
+  --shadow-lift:0 24px 60px -22px rgba(28,24,18,.35);
+  --shadow-soft:0 2px 10px rgba(28,24,18,.10);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.6;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  transition:background .5s var(--ease),color .5s var(--ease);
+}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--hilton);outline-offset:3px;border-radius:4px}
+::selection{background:var(--hilton);color:#fff}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;top:-100px;left:16px;z-index:999;background:var(--hilton);color:#fff;padding:12px 20px;border-radius:8px;transition:top .2s}
+.skip:focus{top:16px}
+
+/* ============ TYPE ============ */
+.display{
+  font-family:'Archivo Expanded','Arial Black',sans-serif;
+  font-weight:800;line-height:.92;letter-spacing:-.03em;
+  text-transform:uppercase;
+}
+.cond{font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.10em}
+.mono{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.06em}
+h1{font-size:clamp(2.6rem,8.5vw,6.4rem);margin:0}
+h2{font-size:clamp(2rem,5vw,3.6rem);margin:0}
+h3{font-size:clamp(1.1rem,2vw,1.45rem);margin:0;letter-spacing:-.01em;font-weight:600}
+p{margin:0 0 1em}
+
+/* eyebrow: encodes catalogue section, not decoration */
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-family:'JetBrains Mono',monospace;font-size:.7rem;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--hilton);
+  margin-bottom:18px;
+}
+.eyebrow::after{content:'';flex:1;height:1px;background:var(--line);max-width:180px}
+
+/* ============ SCROLL PROGRESS ============ */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:300;
+  background:linear-gradient(90deg,var(--hilton),var(--brass));transition:width .1s linear}
+
+/* ============ CURSOR SPOTLIGHT ============ */
+#spot{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:0;transition:opacity .5s;
+  background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(184,118,58,.10),transparent 65%)}
+body.has-pointer #spot{opacity:1}
+
+/* ============ NAV ============ */
+#nav{position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:200;
+  display:flex;align-items:center;
+  background:transparent;border-bottom:1px solid transparent;
+  transition:background .4s var(--ease),border-color .4s,backdrop-filter .4s}
+#nav.stuck{
+  background:color-mix(in srgb,var(--bg) 72%,transparent);
+  backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);
+  border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:28px;width:100%}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-mk{width:30px;height:30px;border-radius:50%;flex-shrink:0;
+  background:conic-gradient(from 210deg,var(--hilton),var(--brass) 30%,var(--slate) 62%,var(--hilton));
+  display:grid;place-items:center;box-shadow:0 0 0 1px var(--line-2)}
+.logo-mk::after{content:'';width:11px;height:11px;border-radius:50%;background:var(--bg)}
+.logo-tx{font-family:'Archivo Expanded',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:-.02em;text-transform:uppercase}
+.logo-tx small{display:block;font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.22em;color:var(--ink-dim);font-weight:400}
+.nav-links{display:flex;gap:4px;margin-left:12px}
+.nav-links>li{position:relative;list-style:none}
+.nav-a{display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:9px;
+  font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.98rem;
+  text-transform:uppercase;letter-spacing:.07em;color:var(--ink-dim);
+  transition:color .25s,background .25s}
+.nav-a:hover,.nav-a[aria-expanded="true"]{color:var(--ink);background:var(--glass)}
+.nav-a svg{width:11px;height:11px;transition:transform .3s}
+.nav-a[aria-expanded="true"] svg{transform:rotate(180deg)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:6px}
+.ico{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;color:var(--ink-dim);
+  position:relative;transition:color .25s,background .25s,transform .25s var(--ease)}
+.ico:hover{color:var(--ink);background:var(--glass);transform:translateY(-2px)}
+.ico svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;top:5px;right:5px;min-width:16px;height:16px;padding:0 4px;border-radius:8px;
+  background:var(--hilton);color:#fff;font-family:'JetBrains Mono',monospace;font-size:.58rem;
+  display:grid;place-items:center;font-weight:500;border:2px solid var(--bg)}
+
+/* mega menu */
+.mega{position:absolute;top:calc(100% + 10px);left:-20px;width:min(680px,86vw);
+  background:color-mix(in srgb,var(--surf) 92%,transparent);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px);
+  border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;
+  box-shadow:var(--shadow-lift);display:grid;grid-template-columns:1fr 1fr;gap:26px;
+  opacity:0;visibility:hidden;transform:translateY(-10px);
+  transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+.mega.open{opacity:1;visibility:visible;transform:translateY(0)}
+.mega h4{margin:0 0 12px;font-family:'JetBrains Mono',monospace;font-size:.64rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--hilton)}
+.mega ul{list-style:none;margin:0;padding:0;display:grid;gap:1px}
+.mega li a{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;border-radius:9px;
+  font-size:.9rem;color:var(--ink-dim);transition:all .22s}
+.mega li a:hover{background:var(--glass-2);color:var(--ink);transform:translateX(4px)}
+.mega li a span{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--slate)}
+
+/* hamburger */
+.burger{display:none;width:40px;height:40px;border-radius:11px;place-items:center}
+.burger span{display:block;width:19px;height:1.6px;background:currentColor;border-radius:2px;
+  transition:transform .35s var(--ease),opacity .2s}
+.burger span+span{margin-top:5px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+
+/* ============ HERO ============ */
+section#hero{position:relative;min-height:100svh;display:flex;align-items:center;
+  padding:calc(var(--nav-h) + 40px) 0 60px;overflow:hidden}
+#mesh{position:absolute;inset:0;z-index:0;opacity:.75;
+  background:
+   radial-gradient(46% 52% at 14% 26%,rgba(184,118,58,.30),transparent 62%),
+   radial-gradient(40% 46% at 84% 22%,rgba(201,162,39,.16),transparent 60%),
+   radial-gradient(52% 58% at 62% 88%,rgba(94,107,111,.24),transparent 66%);
+  filter:blur(30px);
+  animation:mesh 22s var(--ease-io) infinite alternate}
+@keyframes mesh{
+  0%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(-3%,2%,0) scale(1.09)}
+  100%{transform:translate3d(3%,-2%,0) scale(1.03)}
+}
+#grain{position:absolute;inset:0;z-index:1;opacity:.16;pointer-events:none;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+#particles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-grid{position:relative;z-index:3;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:clamp(28px,5vw,64px);align-items:center;width:100%}
+.hero-copy{max-width:640px}
+.hero-tag{display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border-radius:100px;
+  background:var(--glass);border:1px solid var(--line-2);backdrop-filter:blur(10px);
+  font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-dim);margin-bottom:26px}
+.dot{width:6px;height:6px;border-radius:50%;background:#3ECF8E;box-shadow:0 0 0 0 rgba(62,207,142,.6);
+  animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(62,207,142,0)}100%{box-shadow:0 0 0 0 rgba(62,207,142,0)}}
+h1 .ln{display:block;overflow:hidden}
+h1 .ln i{display:block;font-style:normal;transform:translateY(102%);
+  animation:rise .95s var(--ease) forwards}
+h1 .ln:nth-child(2) i{animation-delay:.10s}
+h1 .ln:nth-child(3) i{animation-delay:.20s}
+@keyframes rise{to{transform:translateY(0)}}
+.grad{background:linear-gradient(100deg,var(--hilton),var(--brass) 55%,var(--hilton));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:clamp(1rem,1.6vw,1.13rem);color:var(--ink-dim);max-width:480px;margin:26px 0 34px;
+  opacity:0;animation:fade .8s var(--ease) .45s forwards}
+@keyframes fade{to{opacity:1}}
+.hero-cta{display:flex;flex-wrap:wrap;gap:13px;opacity:0;animation:fade .8s var(--ease) .58s forwards}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:15px 30px;border-radius:100px;overflow:hidden;
+  font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.02rem;
+  text-transform:uppercase;letter-spacing:.09em;white-space:nowrap;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s,color .3s;
+  will-change:transform}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+  transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-fill{background:var(--hilton);color:#fff;box-shadow:0 10px 30px -10px rgba(184,118,58,.75)}
+.btn-fill:hover{box-shadow:0 16px 40px -10px rgba(184,118,58,.9)}
+.btn-ghost{background:var(--glass);color:var(--ink);border:1px solid var(--line-2);backdrop-filter:blur(10px)}
+.btn-ghost:hover{background:var(--glass-2);border-color:var(--hilton)}
+.btn-sm{padding:11px 20px;font-size:.9rem}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.4);
+  transform:scale(0);animation:rip .62s var(--ease-io) forwards;pointer-events:none}
+[data-theme="light"] .btn-ghost .ripple{background:rgba(19,21,24,.15)}
+@keyframes rip{to{transform:scale(2.6);opacity:0}}
+
+/* hero stage */
+.stage{position:relative;aspect-ratio:1/1;max-width:560px;margin-inline:auto;width:100%}
+#three{position:absolute;inset:0;border-radius:var(--r-lg);overflow:hidden}
+#three canvas{display:block;width:100%;height:100%}
+.stage-fallback{position:absolute;inset:0;display:grid;place-items:center;border-radius:var(--r-lg);
+  background:linear-gradient(150deg,var(--surf-2),var(--surf));border:1px solid var(--line)}
+.streak{position:absolute;height:1px;width:120px;pointer-events:none;z-index:4;
+  background:linear-gradient(90deg,transparent,var(--brass),transparent);opacity:0}
+.stage-badge{position:absolute;z-index:5;display:flex;align-items:center;gap:9px;
+  padding:10px 15px;border-radius:100px;
+  background:color-mix(in srgb,var(--surf) 78%,transparent);backdrop-filter:blur(16px);
+  border:1px solid var(--line-2);box-shadow:var(--shadow-soft);
+  font-family:'JetBrains Mono',monospace;font-size:.63rem;letter-spacing:.08em;
+  text-transform:uppercase;white-space:nowrap;
+  animation:bob 5.5s var(--ease-io) infinite}
+.stage-badge b{color:var(--hilton);font-weight:500}
+.sb-1{top:9%;left:-4%;animation-delay:0s}
+.sb-2{bottom:16%;right:-5%;animation-delay:-1.9s}
+.sb-3{bottom:3%;left:8%;animation-delay:-3.6s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:56px;
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--line);
+  opacity:0;animation:fade .8s var(--ease) .75s forwards}
+.stat{background:var(--bg);padding:20px 18px;text-align:left}
+.stat b{display:block;font-family:'Archivo Expanded',sans-serif;font-weight:800;
+  font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.02em;line-height:1}
+.stat span{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-dim);display:block;margin-top:7px}
+
+/* ============ SECTIONS ============ */
+section{position:relative;padding:clamp(72px,10vw,132px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;
+  margin-bottom:clamp(34px,5vw,58px);flex-wrap:wrap}
+.sec-head p{color:var(--ink-dim);max-width:470px;margin:14px 0 0}
+.reveal{opacity:0;transform:translateY(34px);
+  transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-d="1"]{transition-delay:.08s}
+.reveal[data-d="2"]{transition-delay:.16s}
+.reveal[data-d="3"]{transition-delay:.24s}
+.reveal[data-d="4"]{transition-delay:.32s}
+.reveal[data-d="5"]{transition-delay:.40s}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/4;
+  border:1px solid var(--line);background:var(--surf);
+  transition:transform .5s var(--ease),border-color .4s,box-shadow .5s var(--ease)}
+.cat:hover{transform:translateY(-8px);border-color:var(--line-2);box-shadow:var(--shadow-lift)}
+.cat-img{position:absolute;inset:0;transition:transform .8s var(--ease)}
+.cat:hover .cat-img{transform:scale(1.07)}
+.cat-body{position:absolute;inset:auto 0 0 0;z-index:2;padding:22px;
+  background:linear-gradient(transparent,rgba(11,12,14,.90) 55%)}
+.cat h3{color:#fff}
+.cat-body p{margin:5px 0 0;font-family:'JetBrains Mono',monospace;font-size:.62rem;
+  letter-spacing:.1em;text-transform:uppercase;color:rgba(245,241,234,.6)}
+.cat-go{position:absolute;top:18px;right:18px;width:36px;height:36px;border-radius:50%;z-index:2;
+  display:grid;place-items:center;background:rgba(245,241,234,.14);backdrop-filter:blur(8px);
+  border:1px solid rgba(245,241,234,.2);color:#fff;
+  opacity:0;transform:scale(.7) rotate(-45deg);transition:all .45s var(--ease)}
+.cat:hover .cat-go{opacity:1;transform:scale(1) rotate(0)}
+.cat-go svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------------------------------------------------------------
+   PROCEDURAL MATERIALS
+   Each material = base tone + structure layer + surface finish.
+   ::before carries structure (veins, grain, pattern),
+   ::after carries finish (gloss sheen, grout, relief).
+   Vector + gradient only: no image requests, sharp at any DPI.
+   Swap any .mat div for <img> when client photography is ready.
+----------------------------------------------------------------*/
+.mat{position:absolute;inset:0;overflow:hidden;isolation:isolate}
+.mat::before,.mat::after{content:'';position:absolute;inset:0;pointer-events:none}
+
+/* --- MARBLE: Cadence Sky. Fractal veining + gold seams + polish --- */
+.mat-marble{
+  background:
+    radial-gradient(ellipse 70% 50% at 28% 22%,#FFFFFF,transparent 62%),
+    radial-gradient(ellipse 55% 65% at 78% 74%,#EDE7DC,transparent 60%),
+    linear-gradient(128deg,#F6F3ED 0%,#E4DED2 42%,#FAF8F4 70%,#DED8CB 100%);
+}
+.mat-marble::before{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='v'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .05' numOctaves='4' seed='7'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='58'/%3E%3C/filter%3E%3Cg filter='url(%23v)' fill='none' stroke-linecap='round'%3E%3Cpath d='M-20 70 Q90 40 180 95 T340 60' stroke='%23A89880' stroke-width='2.6' opacity='.55'/%3E%3Cpath d='M-20 150 Q100 190 200 140 T340 175' stroke='%23B8763A' stroke-width='3.4' opacity='.62'/%3E%3Cpath d='M-20 215 Q120 175 210 235 T340 205' stroke='%23C9A227' stroke-width='2' opacity='.5'/%3E%3Cpath d='M40 -20 Q70 120 30 320' stroke='%239A8C78' stroke-width='1.4' opacity='.4'/%3E%3Cpath d='M240 -20 Q210 140 265 320' stroke='%23B8763A' stroke-width='1.6' opacity='.38'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:cover;
+}
+.mat-marble::after{
+  background:linear-gradient(118deg,transparent 34%,rgba(255,255,255,.55) 47%,rgba(255,255,255,.14) 53%,transparent 66%);
+}
+
+/* --- SLATE / GRANITE: quarry-cut black. Mineral speckle + saw grain --- */
+.mat-slate{
+  background:
+    radial-gradient(ellipse 80% 60% at 35% 30%,#4C555A,transparent 70%),
+    linear-gradient(165deg,#394145 0%,#1E2427 48%,#454E53 100%);
+}
+.mat-slate::before{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .82 0 0 0 0 .84 0 0 0 0 .86 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-size:220px;opacity:.5;mix-blend-mode:screen;
+}
+.mat-slate::after{
+  background:
+    repeating-linear-gradient(92deg,rgba(0,0,0,.30) 0 1px,transparent 1px 22px),
+    linear-gradient(150deg,rgba(255,255,255,.13),transparent 45%);
+}
+
+/* --- DOOR: Hilton steel. Rebated panels + brushed skin + brass handle --- */
+.mat-door{
+  background:linear-gradient(101deg,#2A2019 0%,#54402E 40%,#3A2B1F 64%,#1F1710 100%);
+}
+.mat-door::before{
+  /* frame reveal + two rebated panels, cut with light/shadow pairs so relief reads */
+  background:
+    /* outer frame shadow */
+    linear-gradient(90deg,rgba(0,0,0,.55) 0 7%,transparent 7% 93%,rgba(0,0,0,.55) 93%),
+    linear-gradient(180deg,rgba(0,0,0,.5) 0 5%,transparent 5% 95%,rgba(0,0,0,.5) 95%),
+    /* upper panel: top+left shadow, bottom+right highlight */
+    linear-gradient(180deg,transparent 13%,rgba(0,0,0,.62) 13% 15%,rgba(255,255,255,.10) 15% 16%,transparent 16% 44%,rgba(0,0,0,.30) 44% 45%,rgba(255,255,255,.16) 45% 47%,transparent 47%),
+    linear-gradient(90deg,transparent 19%,rgba(0,0,0,.55) 19% 21%,rgba(255,255,255,.09) 21% 22%,transparent 22% 78%,rgba(0,0,0,.28) 78% 79%,rgba(255,255,255,.14) 79% 81%,transparent 81%),
+    /* lower panel */
+    linear-gradient(180deg,transparent 55%,rgba(0,0,0,.62) 55% 57%,rgba(255,255,255,.10) 57% 58%,transparent 58% 87%,rgba(0,0,0,.30) 87% 88%,rgba(255,255,255,.16) 88% 90%,transparent 90%);
+}
+.mat-door::after{
+  background:
+    /* brass lever handle */
+    radial-gradient(ellipse 2.2% 4.5% at 88% 52%,#E3C766 0 55%,#A8862E 60%,transparent 72%),
+    linear-gradient(90deg,transparent 82%,rgba(201,162,39,.85) 82.5% 88%,transparent 88.5%) 0 51%/100% 1.6% no-repeat,
+    /* brushed steel grain */
+    repeating-linear-gradient(93deg,rgba(255,255,255,.055) 0 1px,transparent 1px 4px),
+    /* raking light down the face */
+    linear-gradient(101deg,rgba(255,255,255,.20) 0 10%,transparent 30%),
+    linear-gradient(275deg,rgba(201,162,39,.14),transparent 40%);
+}
+
+/* --- PORCELAIN: sanitaryware. Deep glaze + bowl form + specular hit --- */
+.mat-porcelain{
+  background:
+    radial-gradient(ellipse 60% 50% at 42% 34%,#FFFFFF,transparent 66%),
+    linear-gradient(152deg,#FDFCFA 0%,#E9E5DE 52%,#F8F6F2 100%);
+}
+.mat-porcelain::before{
+  background:
+    radial-gradient(ellipse 42% 32% at 50% 46%,rgba(94,107,111,.30) 0 68%,rgba(94,107,111,.10) 72%,transparent 78%),
+    radial-gradient(ellipse 34% 24% at 50% 43%,rgba(255,255,255,.85),transparent 70%);
+}
+.mat-porcelain::after{
+  background:
+    radial-gradient(ellipse 15% 7% at 33% 27%,rgba(255,255,255,.95),transparent 72%),
+    linear-gradient(125deg,transparent 46%,rgba(255,255,255,.42) 55%,transparent 64%);
+}
+
+/* --- TERRACOTTA: jali screen. Clay body + pierced lattice + sun warmth --- */
+.mat-terracotta{
+  background:linear-gradient(142deg,#C4813F 0%,#9A5F2C 46%,#BE7B3C 74%,#835023 100%);
+}
+.mat-terracotta::before{
+  /* pierced block: voids read dark because you see through to shadow */
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect width='100' height='100' fill='none'/%3E%3Cg transform='translate(50 50)'%3E%3Cpath d='M0 -34 L34 0 L0 34 L-34 0 Z' fill='%23000' opacity='.62'/%3E%3Cpath d='M0 -22 L22 0 L0 22 L-22 0 Z' fill='%23B8763A' opacity='.9'/%3E%3Cpath d='M0 -12 L12 0 L0 12 L-12 0 Z' fill='%23000' opacity='.55'/%3E%3C/g%3E%3Cg fill='%23000' opacity='.5'%3E%3Ccircle cx='0' cy='0' r='9'/%3E%3Ccircle cx='100' cy='0' r='9'/%3E%3Ccircle cx='0' cy='100' r='9'/%3E%3Ccircle cx='100' cy='100' r='9'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:88px;
+}
+.mat-terracotta::after{
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' seed='5'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23c)' opacity='.28'/%3E%3C/svg%3E"),
+    linear-gradient(142deg,rgba(255,222,175,.26),transparent 46%);
+  background-size:140px,cover;mix-blend-mode:overlay;
+}
+
+/* --- QUARTZ: Galaxy Beige. Engineered aggregate + resin sheen --- */
+.mat-quartz{
+  background:linear-gradient(138deg,#F2EADA 0%,#DFD2B6 46%,#F6F0E3 72%,#D6C8A9 100%);
+}
+.mat-quartz::before{
+  /* engineered = evenly distributed aggregate, unlike granite's clustering */
+  background-image:
+    radial-gradient(circle at 12% 18%,rgba(255,255,255,.95) 0 2.2px,transparent 2.6px),
+    radial-gradient(circle at 62% 34%,rgba(255,255,255,.9) 0 1.6px,transparent 2px),
+    radial-gradient(circle at 38% 72%,rgba(255,255,255,.92) 0 2.4px,transparent 2.8px),
+    radial-gradient(circle at 84% 62%,rgba(160,142,108,.55) 0 1.8px,transparent 2.2px),
+    radial-gradient(circle at 26% 46%,rgba(160,142,108,.45) 0 1.4px,transparent 1.8px),
+    radial-gradient(circle at 72% 88%,rgba(255,255,255,.85) 0 1.9px,transparent 2.3px);
+  background-size:64px 64px,48px 48px,72px 72px,56px 56px,40px 40px,60px 60px;
+}
+.mat-quartz::after{
+  background:linear-gradient(122deg,transparent 40%,rgba(255,255,255,.48) 50%,transparent 62%);
+}
+
+/* Larger surfaces get proportionally larger grain so texture reads correctly */
+.cat .mat::before,.coll .mat::before{background-size:cover}
+.card-media .mat-terracotta::before{background-size:62px}
+.spost .mat-terracotta::before{background-size:50px}
+
+/* ============ PRODUCT CARDS ============ */
+.grid-p{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{position:relative;border-radius:var(--r-lg);overflow:hidden;background:var(--surf);
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .35s}
+.card:hover{transform:translateY(-7px);box-shadow:var(--shadow-lift);border-color:var(--line-2)}
+.card-media{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--surf-2)}
+.card-media .mat{transition:transform .7s var(--ease),opacity .5s}
+.card:hover .card-media .mat{transform:scale(1.08)}
+.card-media .alt{opacity:0}
+.card:hover .card-media .alt{opacity:1}
+.tags{position:absolute;top:12px;left:12px;z-index:3;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.tag{padding:5px 10px;border-radius:100px;font-family:'JetBrains Mono',monospace;
+  font-size:.56rem;letter-spacing:.09em;text-transform:uppercase;font-weight:500;backdrop-filter:blur(8px)}
+.tag-sale{background:#D8442F;color:#fff}
+.tag-ai{background:rgba(11,12,14,.72);color:var(--brass);border:1px solid rgba(201,162,39,.42)}
+.tag-new{background:var(--brass);color:#1A1408}
+.ribbon{position:absolute;top:15px;right:-34px;z-index:3;width:130px;padding:5px 0;text-align:center;
+  transform:rotate(45deg);background:var(--hilton);color:#fff;
+  font-family:'JetBrains Mono',monospace;font-size:.56rem;letter-spacing:.09em;
+  box-shadow:0 3px 10px rgba(0,0,0,.35)}
+.acts{position:absolute;top:12px;right:12px;z-index:4;display:flex;flex-direction:column;gap:7px}
+.card:has(.ribbon) .acts{top:52px}
+.act{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;
+  background:color-mix(in srgb,var(--surf) 82%,transparent);backdrop-filter:blur(12px);
+  border:1px solid var(--line-2);color:var(--ink-dim);
+  opacity:0;transform:translateX(12px);
+  transition:opacity .35s var(--ease),transform .35s var(--ease),color .2s,background .2s}
+.card:hover .act{opacity:1;transform:none}
+.act:nth-child(2){transition-delay:.05s}
+.act:nth-child(3){transition-delay:.1s}
+.act:hover{color:var(--hilton);background:var(--surf)}
+.act.on{color:#D8442F}
+.act.on svg{fill:#D8442F}
+.act svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;z-index:4;padding:11px;border-radius:11px;
+  background:color-mix(in srgb,var(--surf) 88%,transparent);backdrop-filter:blur(14px);
+  border:1px solid var(--line-2);text-align:center;
+  font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.92rem;
+  text-transform:uppercase;letter-spacing:.08em;
+  opacity:0;transform:translateY(12px);transition:all .4s var(--ease)}
+.card:hover .quick{opacity:1;transform:none}
+.card-body{padding:17px 17px 19px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-cat{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--hilton)}
+.card h3{font-size:1.02rem}
+.rate{display:flex;align-items:center;gap:6px;font-size:.76rem;color:var(--ink-dim)}
+.stars{display:flex;gap:1.5px;color:var(--brass)}
+.stars svg{width:12px;height:12px;fill:currentColor;stroke:none}
+.stars .off{opacity:.24}
+.price{display:flex;align-items:baseline;gap:9px;margin-top:auto;padding-top:5px}
+.price b{font-family:'Archivo Expanded',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+.price s{color:var(--ink-dim);font-size:.82rem}
+.price em{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.6rem;color:#3ECF8E}
+.unit{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--ink-dim);letter-spacing:.06em}
+.swatches{display:flex;gap:6px}
+.sw{width:19px;height:19px;border-radius:50%;border:1.5px solid var(--line-2);cursor:pointer;
+  transition:transform .22s var(--ease),border-color .22s}
+.sw:hover,.sw.on{transform:scale(1.18);border-color:var(--hilton)}
+.sizes{display:flex;gap:5px;flex-wrap:wrap}
+.size{padding:3px 9px;border-radius:6px;border:1px solid var(--line-2);
+  font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--ink-dim);
+  transition:all .22s}
+.size:hover,.size.on{background:var(--hilton);color:#fff;border-color:var(--hilton)}
+.stock{display:flex;align-items:center;gap:7px;font-family:'JetBrains Mono',monospace;font-size:.58rem;
+  letter-spacing:.06em;color:var(--ink-dim);text-transform:uppercase}
+.bar{flex:1;height:2.5px;border-radius:2px;background:var(--line-2);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,var(--hilton),var(--brass));width:0;
+  transition:width 1.1s var(--ease) .2s}
+.card.in .bar i{width:var(--w)}
+.stock.low i{background:linear-gradient(90deg,#D8442F,#E8763F)}
+.atc{margin-top:4px;width:100%;padding:12px;border-radius:10px;background:var(--glass-2);
+  border:1px solid var(--line-2);position:relative;overflow:hidden;
+  font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.94rem;
+  text-transform:uppercase;letter-spacing:.09em;
+  transition:background .3s,color .3s,border-color .3s}
+.atc:hover{background:var(--hilton);color:#fff;border-color:var(--hilton)}
+.atc.done{background:#3ECF8E;color:#08130D;border-color:#3ECF8E}
+
+/* skeleton */
+.skel{position:absolute;inset:0;z-index:6;background:var(--surf-2);
+  transition:opacity .5s;pointer-events:none}
+.skel::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,var(--glass-2),transparent);
+  animation:shim 1.5s infinite}
+@keyframes shim{to{transform:translateX(100%)}}
+.card.loaded .skel{opacity:0}
+
+/* ============ SHOWCASE ============ */
+.showcase{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  background:var(--surf);display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.sc-visual{position:relative;overflow:hidden;background:var(--surf-2)}
+.sc-obj{position:absolute;inset:12%;border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--shadow-lift);cursor:pointer;
+  transform-style:preserve-3d;
+  transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.sc-obj:hover{box-shadow:0 40px 90px -20px rgba(0,0,0,.9)}
+.sc-obj::after{content:'';position:absolute;inset:0;opacity:0;
+  background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.42) 50%,transparent 60%);
+  transition:opacity .3s}
+.sc-obj:hover::after{opacity:1;animation:sheen 1.5s var(--ease)}
+@keyframes sheen{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.sc-hint{position:absolute;bottom:20px;left:0;right:0;text-align:center;z-index:3;
+  font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-dim);transition:opacity .3s}
+.sc-visual.burst .sc-hint{opacity:0}
+.spec{position:absolute;z-index:4;padding:9px 14px;border-radius:100px;
+  background:color-mix(in srgb,var(--surf) 84%,transparent);backdrop-filter:blur(14px);
+  border:1px solid var(--line-2);box-shadow:var(--shadow-soft);white-space:nowrap;
+  font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;
+  opacity:0;transform:translate(-50%,-50%) scale(.5);pointer-events:none;
+  transition:opacity .55s var(--ease),transform .55s var(--ease)}
+.spec b{color:var(--hilton);font-weight:500}
+.sc-visual.burst .spec{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.sc-visual.burst .spec:nth-of-type(1){transition-delay:.02s}
+.sc-visual.burst .spec:nth-of-type(2){transition-delay:.08s}
+.sc-visual.burst .spec:nth-of-type(3){transition-delay:.14s}
+.sc-visual.burst .spec:nth-of-type(4){transition-delay:.20s}
+.sc-visual.burst .spec:nth-of-type(5){transition-delay:.26s}
+.sc-info{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:18px}
+.sc-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:6px}
+.sc-tab{padding:8px 16px;border-radius:100px;border:1px solid var(--line-2);
+  font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:.88rem;
+  text-transform:uppercase;letter-spacing:.08em;color:var(--ink-dim);transition:all .28s}
+.sc-tab:hover{color:var(--ink);border-color:var(--line-2)}
+.sc-tab.on{background:var(--hilton);color:#fff;border-color:var(--hilton)}
+.sc-specs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:6px}
+.sc-specs div{background:var(--surf);padding:14px 16px}
+.sc-specs dt{font-family:'JetBrains Mono',monospace;font-size:.57rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--ink-dim);margin-bottom:4px}
+.sc-specs dd{margin:0;font-weight:600;font-size:.94rem}
+
+/* before/after */
+.ba{position:relative;aspect-ratio:16/10;border-radius:var(--r-lg);overflow:hidden;
+  border:1px solid var(--line);cursor:ew-resize;user-select:none;touch-action:none}
+.ba-l,.ba-r{position:absolute;inset:0}
+.ba-r{clip-path:inset(0 0 0 var(--split,50%))}
+.ba-lab{position:absolute;bottom:16px;z-index:3;padding:7px 14px;border-radius:100px;
+  background:rgba(11,12,14,.68);backdrop-filter:blur(10px);color:#F5F1EA;
+  font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase}
+.ba-lab.l{left:16px}.ba-lab.r{right:16px}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;z-index:4;
+  background:var(--bisque);box-shadow:0 0 16px rgba(0,0,0,.6)}
+.ba-handle::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:46px;height:46px;border-radius:50%;background:var(--bisque);
+  box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.ba-handle::before{content:'⟷';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  z-index:2;color:#0B0C0E;font-size:16px;font-weight:700}
+
+/* ============ WHY / FEATURES ============ */
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feat{position:relative;padding:30px;border-radius:var(--r-lg);background:var(--surf);
+  border:1px solid var(--line);overflow:hidden;
+  transition:transform .45s var(--ease),border-color .35s,box-shadow .45s var(--ease)}
+.feat:hover{transform:translateY(-6px);border-color:var(--line-2);box-shadow:var(--shadow-lift)}
+.feat::before{content:'';position:absolute;inset:0;opacity:0;transition:opacity .45s;
+  background:radial-gradient(420px circle at var(--fx,50%) var(--fy,50%),rgba(184,118,58,.13),transparent 65%)}
+.feat:hover::before{opacity:1}
+.feat-ico{position:relative;width:48px;height:48px;border-radius:13px;display:grid;place-items:center;
+  background:var(--glass-2);border:1px solid var(--line-2);color:var(--hilton);margin-bottom:20px;
+  transition:transform .45s var(--ease)}
+.feat:hover .feat-ico{transform:translateY(-4px) rotate(-6deg)}
+.feat-ico svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{position:relative;margin-bottom:9px}
+.feat p{position:relative;color:var(--ink-dim);font-size:.93rem;margin:0}
+
+/* ============ AI ============ */
+.ai-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,54px);align-items:center}
+.ai-list{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.ai-item{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:11px;
+  background:var(--glass);border:1px solid var(--line);font-size:.85rem;
+  transition:all .3s var(--ease)}
+.ai-item:hover{background:var(--glass-2);border-color:var(--hilton);transform:translateX(4px)}
+.ai-item i{width:6px;height:6px;border-radius:50%;background:var(--hilton);flex-shrink:0}
+.chat{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  background:var(--surf);box-shadow:var(--shadow-lift)}
+.chat-top{display:flex;align-items:center;gap:11px;padding:15px 18px;border-bottom:1px solid var(--line);
+  background:var(--glass)}
+.chat-av{width:34px;height:34px;border-radius:50%;flex-shrink:0;
+  background:conic-gradient(from 200deg,var(--hilton),var(--brass),var(--slate),var(--hilton))}
+.chat-top b{display:block;font-size:.9rem}
+.chat-top span{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:#3ECF8E;letter-spacing:.08em}
+.chat-body{padding:18px;display:flex;flex-direction:column;gap:12px;min-height:290px;max-height:290px;overflow-y:auto}
+.msg{max-width:82%;padding:11px 15px;border-radius:15px;font-size:.87rem;line-height:1.5;
+  animation:pop .45s var(--ease) forwards;opacity:0;transform:translateY(9px)}
+@keyframes pop{to{opacity:1;transform:none}}
+.msg.bot{background:var(--glass-2);border:1px solid var(--line);border-bottom-left-radius:5px;align-self:flex-start}
+.msg.me{background:var(--hilton);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.typing{display:flex;gap:4px;padding:14px 16px;align-self:flex-start;
+  background:var(--glass-2);border:1px solid var(--line);border-radius:15px;border-bottom-left-radius:5px}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--ink-dim);animation:blink 1.3s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,60%,100%{opacity:.25;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+.chat-chips{display:flex;gap:7px;padding:0 18px 14px;flex-wrap:wrap}
+.chip{padding:7px 13px;border-radius:100px;border:1px solid var(--line-2);background:var(--glass);
+  font-size:.76rem;color:var(--ink-dim);transition:all .25s}
+.chip:hover{background:var(--hilton);color:#fff;border-color:var(--hilton)}
+.chat-in{display:flex;gap:9px;padding:14px 18px;border-top:1px solid var(--line);background:var(--glass)}
+.chat-in input{flex:1;padding:11px 15px;border-radius:100px;border:1px solid var(--line-2);
+  background:var(--bg);font-size:.87rem;outline:none;transition:border-color .25s}
+.chat-in input:focus{border-color:var(--hilton)}
+.chat-send{width:40px;height:40px;border-radius:50%;background:var(--hilton);color:#fff;
+  display:grid;place-items:center;flex-shrink:0;transition:transform .25s var(--ease)}
+.chat-send:hover{transform:scale(1.08)}
+.chat-send svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ============ TESTIMONIALS ============ */
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;
+  padding-bottom:14px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.tcard{flex:0 0 clamp(280px,32vw,400px);scroll-snap-align:start;padding:28px;
+  border-radius:var(--r-lg);background:var(--surf);border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:16px;
+  transition:transform .4s var(--ease),border-color .3s}
+.tcard:hover{transform:translateY(-5px);border-color:var(--line-2)}
+.tcard p{font-size:.96rem;color:var(--ink-dim);margin:0;flex:1}
+.twho{display:flex;align-items:center;gap:12px}
+.tav{width:40px;height:40px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;
+  background:var(--glass-2);border:1px solid var(--line-2);
+  font-family:'Archivo Expanded',sans-serif;font-weight:800;font-size:.8rem;color:var(--hilton)}
+.twho b{display:block;font-size:.88rem}
+.twho span{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--ink-dim);letter-spacing:.06em}
+.verified{margin-left:auto;display:flex;align-items:center;gap:5px;
+  font-family:'JetBrains Mono',monospace;font-size:.55rem;color:#3ECF8E;letter-spacing:.06em;text-transform:uppercase}
+.verified svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ============ SOCIAL ============ */
+.social{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.spost{position:relative;aspect-ratio:1;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);
+  transition:transform .4s var(--ease)}
+.spost:hover{transform:scale(1.05);z-index:2}
+.spost .mat{transition:transform .6s var(--ease)}
+.spost:hover .mat{transform:scale(1.12)}
+.spost::after{content:'';position:absolute;inset:0;background:rgba(11,12,14,.5);opacity:0;transition:opacity .35s}
+.spost:hover::after{opacity:1}
+.spost em{position:absolute;inset:0;z-index:2;display:grid;place-items:center;color:#fff;
+  font-family:'JetBrains Mono',monospace;font-size:.62rem;font-style:normal;letter-spacing:.08em;
+  opacity:0;transition:opacity .35s}
+.spost:hover em{opacity:1}
+
+/* ============ VIDEO BANNER ============ */
+.vbanner{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  min-height:clamp(320px,48vw,480px);display:grid;place-items:center;text-align:center;
+  background:linear-gradient(140deg,#1B1E22,#0B0C0E 60%,#2A2119)}
+.vbanner::before{content:'';position:absolute;inset:0;opacity:.5;
+  background:radial-gradient(60% 60% at 50% 45%,rgba(184,118,58,.35),transparent 70%);
+  animation:mesh 16s var(--ease-io) infinite alternate}
+.vb-in{position:relative;z-index:2;padding:40px 24px;max-width:640px}
+.vb-in h2,.vb-in p{color:#F5F1EA}
+.play{width:76px;height:76px;border-radius:50%;margin:0 auto 26px;display:grid;place-items:center;
+  background:rgba(245,241,234,.10);border:1px solid rgba(245,241,234,.26);backdrop-filter:blur(10px);
+  color:#F5F1EA;position:relative;transition:transform .35s var(--ease),background .3s}
+.play:hover{transform:scale(1.09);background:rgba(245,241,234,.18)}
+.play::after{content:'';position:absolute;inset:-1px;border-radius:50%;
+  border:1px solid rgba(245,241,234,.4);animation:ring 2.6s var(--ease-io) infinite}
+@keyframes ring{to{transform:scale(1.7);opacity:0}}
+.play svg{width:24px;height:24px;fill:currentColor;stroke:none;margin-left:4px}
+
+/* ============ OFFERS ============ */
+.offer{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  background:var(--surf);padding:clamp(30px,5vw,58px);text-align:center}
+.offer::before{content:'';position:absolute;inset:0;opacity:.7;
+  background:radial-gradient(70% 100% at 50% 0%,rgba(184,118,58,.22),transparent 70%)}
+.offer>*{position:relative;z-index:2}
+.timer{display:flex;justify-content:center;gap:12px;margin:30px 0 34px;flex-wrap:wrap}
+.tunit{min-width:84px;padding:16px 12px;border-radius:var(--r);background:var(--glass);
+  border:1px solid var(--line-2);backdrop-filter:blur(10px)}
+.tunit b{display:block;font-family:'Archivo Expanded',sans-serif;font-weight:800;
+  font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.tunit span{font-family:'JetBrains Mono',monospace;font-size:.56rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-dim);display:block;margin-top:7px}
+
+/* ============ COLLECTIONS ============ */
+.colls{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}
+.coll{position:relative;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);
+  min-height:280px;display:flex;align-items:flex-end;
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.coll:hover{transform:translateY(-6px);box-shadow:var(--shadow-lift)}
+.coll .mat{transition:transform .8s var(--ease)}
+.coll:hover .mat{transform:scale(1.06)}
+.coll-body{position:relative;z-index:2;padding:28px;width:100%;
+  background:linear-gradient(transparent,rgba(11,12,14,.92) 60%)}
+.coll-body h3,.coll-body p{color:#F5F1EA}
+.coll-body p{margin:6px 0 0;font-family:'JetBrains Mono',monospace;font-size:.6rem;
+  letter-spacing:.1em;text-transform:uppercase;color:rgba(245,241,234,.62)}
+.coll-stack{display:grid;gap:16px}
+.coll-stack .coll{min-height:132px}
+
+/* ============ CART / CHECKOUT ============ */
+.co{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}
+.panel{border-radius:var(--r-lg);border:1px solid var(--line);background:var(--surf);padding:clamp(22px,3vw,32px)}
+.steps{display:flex;align-items:center;margin-bottom:30px}
+.step{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;position:relative}
+.step::before{content:'';position:absolute;top:15px;left:-50%;width:100%;height:1.5px;background:var(--line-2);z-index:0}
+.step:first-child::before{display:none}
+.step.on::before,.step.done::before{background:var(--hilton)}
+.snum{position:relative;z-index:2;width:31px;height:31px;border-radius:50%;display:grid;place-items:center;
+  background:var(--surf);border:1.5px solid var(--line-2);color:var(--ink-dim);
+  font-family:'JetBrains Mono',monospace;font-size:.72rem;transition:all .35s var(--ease)}
+.step.on .snum,.step.done .snum{background:var(--hilton);border-color:var(--hilton);color:#fff}
+.step span{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-dim);text-align:center}
+.step.on span{color:var(--ink)}
+.li{display:flex;gap:14px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.li-img{width:62px;height:62px;border-radius:11px;overflow:hidden;flex-shrink:0;position:relative;border:1px solid var(--line)}
+.li-info{flex:1;min-width:0}
+.li-info b{display:block;font-size:.92rem;margin-bottom:3px}
+.li-info span{font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--ink-dim);letter-spacing:.06em}
+.qty{display:flex;align-items:center;gap:2px;border:1px solid var(--line-2);border-radius:8px;overflow:hidden}
+.qty button{width:28px;height:28px;display:grid;place-items:center;color:var(--ink-dim);transition:all .2s}
+.qty button:hover{background:var(--glass-2);color:var(--ink)}
+.qty span{min-width:28px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:.78rem}
+.field{display:flex;gap:9px;margin:18px 0}
+.field input,.field select{flex:1;padding:12px 15px;border-radius:10px;border:1px solid var(--line-2);
+  background:var(--bg);font-size:.88rem;outline:none;transition:border-color .25s}
+.field input:focus,.field select:focus{border-color:var(--hilton)}
+.rows{display:grid;gap:11px;margin:18px 0}
+.row{display:flex;justify-content:space-between;font-size:.9rem;color:var(--ink-dim)}
+.row.tot{padding-top:14px;border-top:1px solid var(--line);color:var(--ink);
+  font-family:'Archivo Expanded',sans-serif;font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+.pays{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.pay{padding:8px 13px;border-radius:8px;border:1px solid var(--line);background:var(--glass);
+  font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.06em;color:var(--ink-dim)}
+
+/* ============ NEWSLETTER ============ */
+.news{border-radius:var(--r-lg);border:1px solid var(--line);background:var(--surf);
+  padding:clamp(34px,5vw,68px);text-align:center;position:relative;overflow:hidden}
+.news::before{content:'';position:absolute;inset:0;opacity:.6;
+  background:radial-gradient(60% 90% at 50% 100%,rgba(201,162,39,.18),transparent 70%)}
+.news>*{position:relative;z-index:2}
+.nform{display:flex;gap:10px;max-width:480px;margin:28px auto 0;flex-wrap:wrap}
+.nform input{flex:1;min-width:200px;padding:15px 20px;border-radius:100px;border:1px solid var(--line-2);
+  background:var(--bg);outline:none;font-size:.92rem;transition:border-color .25s}
+.nform input:focus{border-color:var(--hilton)}
+
+/* ============ FAQ ============ */
+.faq{max-width:820px;margin:0 auto;border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.q{border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:none}
+.q-btn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:18px;
+  padding:22px clamp(18px,3vw,28px);text-align:left;
+  font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:1.1rem;
+  text-transform:uppercase;letter-spacing:.04em;transition:background .25s,color .25s}
+.q-btn:hover{background:var(--glass)}
+.q-btn i{flex-shrink:0;width:22px;height:22px;position:relative;transition:transform .4s var(--ease)}
+.q-btn i::before,.q-btn i::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  background:currentColor;border-radius:2px;transition:opacity .3s,transform .4s var(--ease)}
+.q-btn i::before{width:13px;height:1.6px}
+.q-btn i::after{width:1.6px;height:13px}
+.q-btn[aria-expanded="true"]{color:var(--hilton)}
+.q-btn[aria-expanded="true"] i::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.q-body{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.q-body p{padding:0 clamp(18px,3vw,28px) 24px;margin:0;color:var(--ink-dim);font-size:.94rem}
+
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--line);padding:clamp(52px,7vw,84px) 0 34px;background:var(--surf)}
+.f-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:38px;margin-bottom:48px}
+.f-col h4{margin:0 0 16px;font-family:'JetBrains Mono',monospace;font-size:.62rem;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--hilton)}
+.f-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.f-col a{color:var(--ink-dim);font-size:.9rem;transition:color .25s,transform .25s;display:inline-block}
+.f-col a:hover{color:var(--ink);transform:translateX(4px)}
+.f-about p{color:var(--ink-dim);font-size:.9rem;max-width:330px;margin:18px 0 22px}
+.socials{display:flex;gap:9px}
+.soc{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:var(--ink-dim);
+  border:1px solid var(--line);background:var(--glass);transition:all .3s var(--ease)}
+.soc:hover{color:var(--hilton);border-color:var(--hilton);transform:translateY(-3px)}
+.soc svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.f-bot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
+  padding-top:26px;border-top:1px solid var(--line);
+  font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.06em;color:var(--ink-dim)}
+.certs{display:flex;gap:8px;flex-wrap:wrap}
+
+/* ============ DRAWERS / MODALS ============ */
+.scrim{position:fixed;inset:0;z-index:400;background:rgba(5,6,7,.62);backdrop-filter:blur(5px);
+  opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);z-index:401;
+  background:var(--bg);border-left:1px solid var(--line);display:flex;flex-direction:column;
+  transform:translateX(100%);transition:transform .5s var(--ease);box-shadow:var(--shadow-lift)}
+.drawer.open{transform:none}
+.dr-top{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line)}
+.dr-top h3{font-family:'Archivo Expanded',sans-serif;font-weight:800;text-transform:uppercase;font-size:1rem;letter-spacing:-.01em}
+.dr-body{flex:1;overflow-y:auto;padding:20px 22px}
+.dr-foot{padding:20px 22px;border-top:1px solid var(--line);background:var(--glass)}
+.x{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:var(--ink-dim);transition:all .25s}
+.x:hover{background:var(--glass-2);color:var(--ink);transform:rotate(90deg)}
+.x svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round}
+.empty{text-align:center;padding:56px 20px;color:var(--ink-dim)}
+.empty svg{width:44px;height:44px;stroke:currentColor;fill:none;stroke-width:1.2;margin-bottom:16px;opacity:.5}
+
+/* modal */
+.modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-46%) scale(.96);z-index:401;
+  width:min(880px,94vw);max-height:88vh;overflow-y:auto;border-radius:var(--r-lg);
+  background:var(--bg);border:1px solid var(--line-2);box-shadow:var(--shadow-lift);
+  opacity:0;visibility:hidden;transition:all .45s var(--ease)}
+.modal.open{opacity:1;visibility:visible;transform:translate(-50%,-50%) scale(1)}
+.modal-in{display:grid;grid-template-columns:1fr 1fr}
+.modal-vis{position:relative;min-height:340px;background:var(--surf-2)}
+.modal-info{padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:14px}
+
+/* search overlay */
+.search-o{position:fixed;inset:0;z-index:402;background:color-mix(in srgb,var(--bg) 94%,transparent);
+  backdrop-filter:blur(22px);opacity:0;visibility:hidden;transition:all .4s var(--ease);
+  padding:14vh 20px;overflow-y:auto}
+.search-o.open{opacity:1;visibility:visible}
+.search-box{max-width:660px;margin:0 auto}
+.search-in{display:flex;align-items:center;gap:14px;padding:18px 24px;border-radius:100px;
+  border:1px solid var(--line-2);background:var(--surf);box-shadow:var(--shadow-lift)}
+.search-in input{flex:1;background:none;border:none;outline:none;font-size:1.05rem}
+.search-in svg{width:20px;height:20px;stroke:var(--ink-dim);fill:none;stroke-width:1.8;stroke-linecap:round;flex-shrink:0}
+.mic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;flex-shrink:0;
+  background:var(--glass-2);color:var(--ink-dim);transition:all .3s}
+.mic:hover,.mic.rec{background:var(--hilton);color:#fff}
+.mic.rec{animation:pulse2 1.4s infinite}
+@keyframes pulse2{0%,100%{box-shadow:0 0 0 0 rgba(184,118,58,.5)}50%{box-shadow:0 0 0 12px rgba(184,118,58,0)}}
+.search-hint{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px;justify-content:center}
+.search-res{margin-top:26px;display:grid;gap:9px}
+.sres{display:flex;align-items:center;gap:14px;padding:13px 16px;border-radius:var(--r);
+  background:var(--surf);border:1px solid var(--line);transition:all .28s}
+.sres:hover{border-color:var(--hilton);transform:translateX(5px)}
+.sres-img{width:44px;height:44px;border-radius:9px;overflow:hidden;position:relative;flex-shrink:0}
+
+/* visual search dropzone */
+.drop{margin-top:20px;padding:30px;border-radius:var(--r-lg);border:1.5px dashed var(--line-2);
+  text-align:center;color:var(--ink-dim);transition:all .3s;cursor:pointer}
+.drop:hover,.drop.over{border-color:var(--hilton);background:var(--glass);color:var(--ink)}
+.drop svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:1.4;margin-bottom:11px}
+
+/* toasts */
+.toasts{position:fixed;left:20px;bottom:20px;z-index:500;display:flex;flex-direction:column-reverse;gap:10px;
+  max-width:min(340px,calc(100vw - 40px))}
+.toast{display:flex;align-items:center;gap:12px;padding:13px 17px;border-radius:var(--r);
+  background:color-mix(in srgb,var(--surf) 92%,transparent);backdrop-filter:blur(18px);
+  border:1px solid var(--line-2);box-shadow:var(--shadow-lift);
+  transform:translateX(-115%);opacity:0;transition:all .5s var(--ease)}
+.toast.in{transform:none;opacity:1}
+.toast-img{width:38px;height:38px;border-radius:9px;overflow:hidden;flex-shrink:0;position:relative}
+.toast b{display:block;font-size:.83rem}
+.toast span{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--ink-dim);letter-spacing:.05em}
+
+/* live counter */
+.live{position:fixed;right:20px;bottom:20px;z-index:120;display:flex;align-items:center;gap:9px;
+  padding:10px 16px;border-radius:100px;
+  background:color-mix(in srgb,var(--surf) 88%,transparent);backdrop-filter:blur(16px);
+  border:1px solid var(--line-2);box-shadow:var(--shadow-soft);
+  font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.05em;
+  transform:translateY(90px);transition:transform .5s var(--ease)}
+.live.in{transform:none}
+
+/* AI FAB */
+.fab{position:fixed;right:20px;bottom:78px;z-index:130;width:54px;height:54px;border-radius:50%;
+  display:grid;place-items:center;background:var(--hilton);color:#fff;
+  box-shadow:0 14px 34px -8px rgba(184,118,58,.75);
+  transform:scale(0);transition:transform .5s var(--ease)}
+.fab.in{transform:scale(1)}
+.fab:hover{transform:scale(1.09)}
+.fab svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.fab::after{content:'';position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--hilton);
+  animation:ring 2.8s var(--ease-io) infinite}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:1080px){
+  .grid-p,.cats{grid-template-columns:repeat(3,1fr)}
+  .feats{grid-template-columns:repeat(2,1fr)}
+  .social{grid-template-columns:repeat(4,1fr)}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .burger{display:grid}
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-copy{max-width:none}
+  .stage{max-width:400px}
+  .showcase,.ai-wrap,.co,.colls,.modal-in{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .coll-stack{grid-template-columns:1fr 1fr}
+  .modal-vis{min-height:250px}
+  /* mobile nav panel */
+  .nav-links.mob{display:grid;position:fixed;top:var(--nav-h);left:0;right:0;
+    background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(24px);
+    border-bottom:1px solid var(--line);padding:16px;gap:3px;z-index:199;
+    max-height:calc(100svh - var(--nav-h));overflow-y:auto}
+  .nav-links.mob .nav-a{font-size:1.15rem;padding:14px 16px}
+  .mega{position:static;width:auto;opacity:1;visibility:visible;transform:none;
+    box-shadow:none;background:var(--glass);grid-template-columns:1fr;padding:14px;
+    display:none;margin:4px 0}
+  .mega.open{display:grid}
+}
+@media(max-width:680px){
+  .grid-p,.cats{grid-template-columns:repeat(2,1fr)}
+  .feats{grid-template-columns:1fr}
+  .ai-list{grid-template-columns:1fr}
+  .social{grid-template-columns:repeat(3,1fr)}
+  .f-grid{grid-template-columns:1fr;gap:30px}
+  .sc-specs{grid-template-columns:1fr}
+  .coll-stack{grid-template-columns:1fr}
+  .live{display:none}
+  .fab{bottom:20px}
+  .sb-1,.sb-2,.sb-3{transform:scale(.85)}
+  .toasts{left:14px;bottom:14px}
+}
+@media(max-width:420px){
+  .grid-p{grid-template-columns:1fr}
+  .card-body{padding:15px}
+}
+
+/* ============ A11Y: REDUCED MOTION ============ */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important;scroll-behavior:auto!important}
+  h1 .ln i{transform:none}
+  .hero-sub,.hero-cta,.stats{opacity:1}
+  .reveal{opacity:1;transform:none}
+  #spot{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<div id="spot" aria-hidden="true"></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<!-- ============ NAV ============ -->
+<header id="nav">
+<div class="wrap nav-in">
+  <a href="#" class="logo" aria-label="Sam Hilton home">
+    <span class="logo-mk" aria-hidden="true"></span>
+    <span class="logo-tx">Sam&nbsp;Hilton<small>Surfaces &amp; Openings</small></span>
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li>
+      <button class="nav-a" aria-expanded="false" data-mega="m1">Tiles
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="mega" id="m1">
+        <div>
+          <h4>By format</h4>
+          <ul>
+            <li><a href="#best">2×4 Glossy <span>1200×600</span></a></li>
+            <li><a href="#best">2×4 Matt Carving <span>1200×600</span></a></li>
+            <li><a href="#best">2×2 Matt <span>600×600</span></a></li>
+            <li><a href="#best">2×2 Sugar <span>600×600</span></a></li>
+            <li><a href="#best">16×16 Parking <span>400×400</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>By room</h4>
+          <ul>
+            <li><a href="#new">Bathroom 12×18 <span>Wall</span></a></li>
+            <li><a href="#new">Kitchen poster <span>Wall</span></a></li>
+            <li><a href="#new">Elevation 12×18 <span>Facade</span></a></li>
+            <li><a href="#new">2×2 Galicha <span>Centrepiece</span></a></li>
+            <li><a href="#new">Terracotta jali <span>Facade</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+    <li>
+      <button class="nav-a" aria-expanded="false" data-mega="m2">Doors
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="mega" id="m2">
+        <div>
+          <h4>Hilton Germany</h4>
+          <ul>
+            <li><a href="#showcase">Galvanized steel <span>₹18,000</span></a></li>
+            <li><a href="#showcase">Designer panel <span>₹22,500</span></a></li>
+            <li><a href="#showcase">Security series <span>₹26,000</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Frames &amp; more</h4>
+          <ul>
+            <li><a href="#best">Ship door <span>₹3,500</span></a></li>
+            <li><a href="#best">Granite choukhat <span>Per ft</span></a></li>
+            <li><a href="#best">Red stone choukhat <span>Per ft</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+    <li><a class="nav-a" href="#cats">Sanitary</a></li>
+    <li><a class="nav-a" href="#colls">Stone</a></li>
+    <li><a class="nav-a" href="#ai">AI Studio</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="ico" id="themeBtn" aria-label="Switch to light mode" title="Theme">
+      <svg id="themeIcon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+    </button>
+    <button class="ico" id="searchBtn" aria-label="Search products">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </button>
+    <button class="ico" id="notifBtn" aria-label="Notifications">
+      <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+      <span class="badge" id="notifCount">3</span>
+    </button>
+    <button class="ico" id="wishBtn" aria-label="Wishlist">
+      <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 000-7.8z"/></svg>
+      <span class="badge" id="wishCount" style="display:none">0</span>
+    </button>
+    <button class="ico" id="accBtn" aria-label="Account">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </button>
+    <button class="ico" id="cartBtn" aria-label="Cart">
+      <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 002 1.6h9.7a2 2 0 002-1.6L23 6H6"/></svg>
+      <span class="badge" id="cartCount" style="display:none">0</span>
+    </button>
+    <button class="ico burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. HERO ============ -->
+<section id="hero">
+  <div id="mesh" aria-hidden="true"></div>
+  <div id="grain" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="hero-tag"><i class="dot"></i>Warehouse open · 412 SKUs in stock today</span>
+      <h1 class="display">
+        <span class="ln"><i>Surfaces</i></span>
+        <span class="ln"><i>that outlast</i></span>
+        <span class="ln"><i class="grad">the building.</i></span>
+      </h1>
+      <p class="hero-sub">Vitrified tiles, sanitaryware, granite and German-engineered steel doors. Trade pricing, site delivery across the state, and a finish warranty measured in decades — not seasons.</p>
+      <div class="hero-cta">
+        <button class="btn btn-fill" data-scroll="#best">Browse the catalogue
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <button class="btn btn-ghost" data-scroll="#ai">Get a quote in 60s</button>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b data-count="412">0</b><span>SKUs in stock</span></div>
+        <div class="stat"><b data-count="19" data-suffix=" yrs">0</b><span>Trading since 2007</span></div>
+        <div class="stat"><b data-count="2140" data-suffix="+">0</b><span>Sites supplied</span></div>
+        <div class="stat"><b data-count="10" data-suffix=" yr">0</b><span>Finish warranty</span></div>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div id="three" role="img" aria-label="Slowly rotating glazed porcelain tile slab">
+        <div class="stage-fallback" id="stageFallback"><div class="mat mat-marble"></div></div>
+      </div>
+      <div class="streak" id="streak1"></div>
+      <div class="streak" id="streak2"></div>
+      <span class="stage-badge sb-1"><b>◆</b> Glazed vitrified · 9mm</span>
+      <span class="stage-badge sb-2"><b>◆</b> PEI IV rated</span>
+      <span class="stage-badge sb-3"><b>◆</b> ₹68 <span style="color:var(--ink-dim)">/ sq.ft</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. CATEGORIES ============ -->
+<section id="cats">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Catalogue</span>
+        <h2 class="display">Six aisles.<br>Everything a floor needs.</h2>
+      </div>
+      <p>Walk the warehouse the way a contractor does — by trade, not by marketing category.</p>
+    </div>
+    <div class="cats">
+      <a href="#best" class="cat reveal" data-d="1">
+        <div class="cat-img"><div class="mat mat-marble"></div></div>
+        <span class="cat-go"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        <div class="cat-body"><h3>Floor Tiles</h3><p>2×4 · 2×2 · 96 designs</p></div>
+      </a>
+      <a href="#best" class="cat reveal" data-d="2">
+        <div class="cat-img"><div class="mat mat-porcelain"></div></div>
+        <span class="cat-go"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        <div class="cat-body"><h3>Sanitaryware</h3><p>Basins · WC · 41 models</p></div>
+      </a>
+      <a href="#showcase" class="cat reveal" data-d="3">
+        <div class="cat-img"><div class="mat mat-door"></div></div>
+        <span class="cat-go"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        <div class="cat-body"><h3>Steel Doors</h3><p>Hilton Germany · 12 finishes</p></div>
+      </a>
+      <a href="#colls" class="cat reveal" data-d="4">
+        <div class="cat-img"><div class="mat mat-slate"></div></div>
+        <span class="cat-go"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+        <div class="cat-body"><h3>Granite &amp; Quartz</h3><p>Slabs · Choukhat · Tops</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. BEST SELLERS ============ -->
+<section id="best">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Moves fastest</span>
+        <h2 class="display">Best sellers</h2>
+      </div>
+      <p>Ranked by cartons leaving the gate over the last 90 days.</p>
+    </div>
+    <div class="grid-p" id="bestGrid"></div>
+  </div>
+</section>
+
+<!-- ============ 4. NEW ARRIVALS ============ -->
+<section id="new">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Landed this month</span>
+        <h2 class="display">New arrivals</h2>
+      </div>
+      <p>Fresh off the Morbi and Ahmedabad lines. Samples available at the counter.</p>
+    </div>
+    <div class="grid-p" id="newGrid"></div>
+  </div>
+</section>
+
+<!-- ============ 5. INTERACTIVE SHOWCASE ============ -->
+<section id="showcase">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Cutaway</span>
+        <h2 class="display">Tap the door.<br>Watch it come apart.</h2>
+      </div>
+      <p>Every Hilton door is eleven layers. Click the panel to separate them.</p>
+    </div>
+
+    <div class="showcase reveal">
+      <div class="sc-visual" id="scVisual">
+        <div class="sc-obj" id="scObj"><div class="mat mat-door"></div></div>
+        <span class="spec" style="left:22%;top:20%"><b>01</b> Galvanized steel skin, 0.8mm</span>
+        <span class="spec" style="left:76%;top:32%"><b>02</b> CFC-free PU foam core</span>
+        <span class="spec" style="left:20%;top:58%"><b>03</b> Anti-theft 3-point lock</span>
+        <span class="spec" style="left:78%;top:70%"><b>04</b> Powder-coat, 10-yr warranty</span>
+        <span class="spec" style="left:50%;top:86%"><b>05</b> Rebated frame, on-site fit</span>
+        <span class="sc-hint">Click to separate layers</span>
+      </div>
+      <div class="sc-info">
+        <div class="sc-tabs">
+          <button class="sc-tab on" data-sc="door">Hilton Door</button>
+          <button class="sc-tab" data-sc="tile">Glazed Tile</button>
+          <button class="sc-tab" data-sc="stone">Granite Slab</button>
+        </div>
+        <span class="eyebrow" id="scEyebrow">Hilton Germany · One Click</span>
+        <h3 style="font-size:clamp(1.5rem,3vw,2.1rem)" id="scTitle">Galvanized steel entry door</h3>
+        <p style="color:var(--ink-dim)" id="scDesc">German-engineered, made for Indian monsoons. Zero warp, zero termite, zero rust — the reason it costs more than the plywood door your carpenter will recommend.</p>
+        <dl class="sc-specs" id="scSpecs">
+          <div><dt>Price</dt><dd>₹18,000</dd></div>
+          <div><dt>Sizes</dt><dd>7×3 · 7×3.5 · custom</dd></div>
+          <div><dt>Core</dt><dd>PU foam, 45kg/m³</dd></div>
+          <div><dt>Warranty</dt><dd>10 years finish</dd></div>
+        </dl>
+        <button class="btn btn-fill btn-sm" style="align-self:flex-start;margin-top:8px" data-add="Hilton Door">Add to cart
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- before / after -->
+    <div style="margin-top:60px" class="reveal">
+      <div class="sec-head" style="margin-bottom:26px">
+        <div>
+          <span class="eyebrow">Same room, six days apart</span>
+          <h2 class="display" style="font-size:clamp(1.5rem,3.4vw,2.4rem)">Before &amp; after</h2>
+        </div>
+      </div>
+      <div class="ba" id="ba" role="slider" tabindex="0" aria-label="Before and after comparison" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+        <div class="ba-l"><div class="mat mat-slate"></div></div>
+        <div class="ba-r"><div class="mat mat-marble"></div></div>
+        <span class="ba-lab l">Before · bare screed</span>
+        <span class="ba-lab r">After · 2×4 Cadence Sky</span>
+        <div class="ba-handle" id="baHandle"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. WHY CHOOSE US ============ -->
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">The difference</span>
+        <h2 class="display">Why contractors<br>keep coming back</h2>
+      </div>
+      <p>Nineteen years supplying sites means we know what actually goes wrong.</p>
+    </div>
+    <div class="feats">
+      <div class="feat reveal" data-d="1">
+        <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h3>Site delivery in 48 hours</h3>
+        <p>Own fleet, own loaders. We deliver to the plot, not to the nearest main road — including upper floors.</p>
+      </div>
+      <div class="feat reveal" data-d="2">
+        <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Breakage covered</h3>
+        <p>Tiles arrive cracked, we replace the carton. No photographs, no arguments, no deduction from the next bill.</p>
+      </div>
+      <div class="feat reveal" data-d="3">
+        <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
+        <h3>Trade rates, posted openly</h3>
+        <p>The price you see is the price a builder pays at 500 sq.ft. No haggling theatre, no separate rate card for outsiders.</p>
+      </div>
+      <div class="feat reveal" data-d="4">
+        <div class="feat-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Lot matching guaranteed</h3>
+        <p>We reserve a single batch for your full order. Shade variation across a 1,200 sq.ft floor is the fastest way to ruin one.</p>
+      </div>
+      <div class="feat reveal" data-d="5">
+        <div class="feat-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Counter open till 8pm</h3>
+        <p>Including Sundays. Because site problems appear at 6pm, not at 11am on a Tuesday.</p>
+      </div>
+      <div class="feat reveal" data-d="5">
+        <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 00-6 0v4"/><rect x="2" y="9" width="20" height="12" rx="2"/></svg></div>
+        <h3>Credit for regulars</h3>
+        <p>30-day terms after your third order. Paperwork done once, at the counter, in fifteen minutes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. AI SHOPPING ============ -->
+<section id="ai">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Demo · not connected to live stock</span>
+        <h2 class="display">Ask it like<br>you'd ask the counter</h2>
+      </div>
+      <p>Type in Hindi, English or a mix. It works out quantities, wastage and cartons for you.</p>
+    </div>
+
+    <div class="ai-wrap">
+      <div class="reveal">
+        <div class="chat">
+          <div class="chat-top">
+            <div class="chat-av" aria-hidden="true"></div>
+            <div><b>Counter Assistant</b><span>● Online</span></div>
+          </div>
+          <div class="chat-body" id="chatBody">
+            <div class="msg bot">Namaste! Kya chahiye — tiles, sanitary, ya door? Room ka size bata dijiye, main quantity nikal deta hoon.</div>
+          </div>
+          <div class="chat-chips">
+            <button class="chip" data-q="12x10 ka bedroom, 2x2 matt chahiye">12×10 bedroom, 2×2 matt</button>
+            <button class="chip" data-q="Hilton door 7x3 ka rate?">Hilton door 7×3 rate?</button>
+            <button class="chip" data-q="Bathroom ke liye kitne tiles?">Bathroom quantity</button>
+          </div>
+          <div class="chat-in">
+            <label class="sr" for="chatInput">Message the assistant</label>
+            <input id="chatInput" placeholder="Type your question…" autocomplete="off">
+            <button class="chat-send" id="chatSend" aria-label="Send">
+              <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" data-d="1">
+        <p style="color:var(--ink-dim);margin-bottom:20px">Twenty assisted-shopping tools, built into the storefront. Every one is a working interface demo — the models aren't wired to live inventory yet.</p>
+        <div class="ai-list">
+          <div class="ai-item"><i></i>Shopping assistant</div>
+          <div class="ai-item"><i></i>Recommendation engine</div>
+          <div class="ai-item"><i></i>Natural-language search</div>
+          <div class="ai-item"><i></i>Visual search by photo</div>
+          <div class="ai-item"><i></i>Size &amp; quantity calculator</div>
+          <div class="ai-item"><i></i>Product comparison</div>
+          <div class="ai-item"><i></i>Bundle suggestions</div>
+          <div class="ai-item"><i></i>Frequently bought together</div>
+          <div class="ai-item"><i></i>Smart wishlist</div>
+          <div class="ai-item"><i></i>Recently viewed</div>
+          <div class="ai-item"><i></i>Voice search</div>
+          <div class="ai-item"><i></i>Personalised homepage</div>
+          <div class="ai-item"><i></i>Review summary</div>
+          <div class="ai-item"><i></i>Product quiz</div>
+          <div class="ai-item"><i></i>Gift finder</div>
+          <div class="ai-item"><i></i>Dynamic pricing banner</div>
+          <div class="ai-item"><i></i>Inventory alerts</div>
+          <div class="ai-item"><i></i>Smart cart upsells</div>
+          <div class="ai-item"><i></i>Customer support</div>
+          <div class="ai-item"><i></i>Order tracking</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. TESTIMONIALS ============ -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">2,140 verified site deliveries</span>
+        <h2 class="display">What the trade says</h2>
+      </div>
+      <div style="max-width:400px">
+        <div style="padding:16px 18px;border-radius:14px;background:var(--glass);border:1px solid var(--line)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--hilton);margin-bottom:8px">Review summary · AI</div>
+          <p style="margin:0;font-size:.88rem;color:var(--ink-dim)">Across 2,140 reviews, delivery speed and lot consistency draw the most praise. The recurring complaint is showroom parking on weekends.</p>
+        </div>
+      </div>
+    </div>
+    <div class="rail" id="reviewRail"></div>
+  </div>
+</section>
+
+<!-- ============ 9. SOCIAL ============ -->
+<section id="social">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">@samhilton.surfaces</span>
+        <h2 class="display">Laid on real floors</h2>
+      </div>
+      <p>Sites we supplied, photographed by the contractors who finished them.</p>
+    </div>
+    <div class="social">
+      <a href="#" class="spost reveal"><div class="mat mat-marble"></div><em>2.4k ♥</em></a>
+      <a href="#" class="spost reveal" data-d="1"><div class="mat mat-door"></div><em>1.8k ♥</em></a>
+      <a href="#" class="spost reveal" data-d="2"><div class="mat mat-quartz"></div><em>3.1k ♥</em></a>
+      <a href="#" class="spost reveal" data-d="3"><div class="mat mat-terracotta"></div><em>942 ♥</em></a>
+      <a href="#" class="spost reveal" data-d="4"><div class="mat mat-slate"></div><em>1.2k ♥</em></a>
+      <a href="#" class="spost reveal" data-d="5"><div class="mat mat-porcelain"></div><em>2.7k ♥</em></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. VIDEO BANNER ============ -->
+<section id="video">
+  <div class="wrap">
+    <div class="vbanner reveal">
+      <div class="vb-in">
+        <button class="play" id="playBtn" aria-label="Play warehouse film">
+          <svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>
+        </button>
+        <span class="eyebrow" style="justify-content:center">Two minutes inside</span>
+        <h2 class="display">40,000 sq.ft<br>of stock, on the floor</h2>
+        <p style="color:var(--bisque-dim);max-width:460px;margin:16px auto 0">No catalogue ordering, no six-week waits. What you see on the rack goes on your truck the same afternoon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 11. LIMITED OFFERS ============ -->
+<section id="offers">
+  <div class="wrap">
+    <div class="offer reveal">
+      <span class="eyebrow" style="justify-content:center">Monsoon clearance</span>
+      <h2 class="display">Up to 34% off<br>discontinued lots</h2>
+      <p style="color:var(--ink-dim);max-width:480px;margin:16px auto 0">Perfect tiles, retired designs. Once the pallet is gone the design does not come back.</p>
+      <div class="timer" id="timer">
+        <div class="tunit"><b id="tD">02</b><span>Days</span></div>
+        <div class="tunit"><b id="tH">14</b><span>Hours</span></div>
+        <div class="tunit"><b id="tM">36</b><span>Mins</span></div>
+        <div class="tunit"><b id="tS">09</b><span>Secs</span></div>
+      </div>
+      <button class="btn btn-fill" data-scroll="#best">Shop the clearance
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. COLLECTIONS ============ -->
+<section id="colls">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Curated lots</span>
+        <h2 class="display">Featured collections</h2>
+      </div>
+      <p>Pre-matched sets — floor, wall and skirting from one batch.</p>
+    </div>
+    <div class="colls">
+      <a href="#best" class="coll reveal"><div class="mat mat-marble"></div>
+        <div class="coll-body"><h3 style="font-size:1.6rem">Cadence Sky</h3><p>Marble-look 2×4 · 14 pieces per set</p></div>
+      </a>
+      <div class="coll-stack">
+        <a href="#best" class="coll reveal" data-d="1"><div class="mat mat-quartz"></div>
+          <div class="coll-body"><h3>Galaxy Beige Quartz</h3><p>Kitchen tops · S&amp;P series</p></div>
+        </a>
+        <a href="#showcase" class="coll reveal" data-d="2"><div class="mat mat-door"></div>
+          <div class="coll-body"><h3>Hilton Signature</h3><p>Entry doors · 12 finishes</p></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13. CART / CHECKOUT ============ -->
+<section id="checkout">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Checkout preview</span>
+        <h2 class="display">Cart to site<br>in four steps</h2>
+      </div>
+      <p>Pay online, or reserve the lot and settle at the counter on pickup.</p>
+    </div>
+    <div class="co">
+      <div class="panel reveal">
+        <div class="steps">
+          <div class="step done"><span class="snum">✓</span><span>Cart</span></div>
+          <div class="step on"><span class="snum">2</span><span>Delivery</span></div>
+          <div class="step"><span class="snum">3</span><span>Payment</span></div>
+          <div class="step"><span class="snum">4</span><span>Done</span></div>
+        </div>
+        <div id="coItems"></div>
+        <div class="field">
+          <label class="sr" for="coupon">Coupon code</label>
+          <input id="coupon" placeholder="Coupon code — try MONSOON15">
+          <button class="btn btn-ghost btn-sm" id="couponBtn">Apply</button>
+        </div>
+        <div class="field">
+          <label class="sr" for="pin">Delivery PIN code</label>
+          <input id="pin" placeholder="Delivery PIN code" inputmode="numeric" maxlength="6">
+          <button class="btn btn-ghost btn-sm" id="pinBtn">Check</button>
+        </div>
+        <p id="shipMsg" style="font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--ink-dim);margin:0"></p>
+      </div>
+
+      <div class="panel reveal" data-d="1">
+        <h3 style="margin-bottom:18px">Order summary</h3>
+        <div class="rows">
+          <div class="row"><span>Subtotal</span><b id="coSub">₹0</b></div>
+          <div class="row"><span>Delivery</span><b id="coShip">₹0</b></div>
+          <div class="row"><span>GST (18%)</span><b id="coTax">₹0</b></div>
+          <div class="row" id="coDiscRow" style="display:none;color:#3ECF8E"><span>Discount</span><b id="coDisc">−₹0</b></div>
+          <div class="row tot"><span>Total</span><b id="coTot">₹0</b></div>
+        </div>
+        <button class="btn btn-fill" style="width:100%">Proceed securely
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <div class="pays">
+          <span class="pay">UPI</span><span class="pay">Razorpay</span><span class="pay">Visa</span>
+          <span class="pay">Mastercard</span><span class="pay">RuPay</span><span class="pay">NetBanking</span>
+        </div>
+        <div style="margin-top:20px;padding-top:18px;border-top:1px solid var(--line)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--hilton);margin-bottom:12px">Frequently bought together</div>
+          <div class="li" style="border:none;padding:10px 0">
+            <div class="li-img"><div class="mat mat-porcelain"></div></div>
+            <div class="li-info"><b>Tile spacers, 3mm</b><span>500 pcs · ₹340</span></div>
+            <button class="btn btn-ghost btn-sm" data-add="Tile spacers">Add</button>
+          </div>
+          <div class="li" style="border:none;padding:10px 0">
+            <div class="li-img"><div class="mat mat-slate"></div></div>
+            <div class="li-info"><b>Tile adhesive, 20kg</b><span>Grade 2 · ₹480</span></div>
+            <button class="btn btn-ghost btn-sm" data-add="Tile adhesive">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14. NEWSLETTER ============ -->
+<section id="newsletter">
+  <div class="wrap">
+    <div class="news reveal">
+      <span class="eyebrow" style="justify-content:center">Wednesday mornings</span>
+      <h2 class="display">New lots, before<br>they hit the floor</h2>
+      <p style="color:var(--ink-dim);max-width:440px;margin:16px auto 0">One email a week: incoming designs, clearance pallets and the current rate card. Unsubscribe in one click.</p>
+      <form class="nform" id="nform">
+        <label class="sr" for="nemail">Email address</label>
+        <input id="nemail" type="email" required placeholder="you@company.com">
+        <button class="btn btn-fill" type="submit">Subscribe</button>
+      </form>
+      <p id="nmsg" style="font-family:'JetBrains Mono',monospace;font-size:.65rem;color:#3ECF8E;margin-top:14px;min-height:18px"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 15. FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal" style="justify-content:center;text-align:center">
+      <div>
+        <span class="eyebrow" style="justify-content:center">Asked at the counter daily</span>
+        <h2 class="display">Questions</h2>
+      </div>
+    </div>
+    <div class="faq reveal" id="faqList"></div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-col f-about">
+        <a href="#" class="logo">
+          <span class="logo-mk" aria-hidden="true"></span>
+          <span class="logo-tx">Sam&nbsp;Hilton<small>Surfaces &amp; Openings</small></span>
+        </a>
+        <p>Tiles, sanitaryware, granite, quartz and Hilton Germany steel doors. Supplying contractors, architects and homeowners since 2007.</p>
+        <div class="socials">
+          <a href="#" class="soc" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+          <a href="#" class="soc" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-12.6 7.3L3 21l2.3-5.3A8.4 8.4 0 1121 11.5z"/></svg></a>
+          <a href="#" class="soc" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
+          <a href="#" class="soc" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M17 2h-3a5 5 0 00-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Catalogue</h4>
+        <ul>
+          <li><a href="#best">Floor tiles</a></li>
+          <li><a href="#new">Wall tiles</a></li>
+          <li><a href="#cats">Sanitaryware</a></li>
+          <li><a href="#showcase">Steel doors</a></li>
+          <li><a href="#colls">Granite &amp; quartz</a></li>
+          <li><a href="#offers">Clearance lots</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Trade</h4>
+        <ul>
+          <li><a href="#">Open a credit account</a></li>
+          <li><a href="#">Bulk rate card</a></li>
+          <li><a href="#">Architect samples</a></li>
+          <li><a href="#">Site delivery zones</a></li>
+          <li><a href="#">Lot reservation</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#faq">Delivery &amp; returns</a></li>
+          <li><a href="#">Track an order</a></li>
+          <li><a href="#">Breakage claim</a></li>
+          <li><a href="#">Warranty registration</a></li>
+          <li><a href="#">Visit the warehouse</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© 2026 Sam Hilton Door / One Click Enterprises · GSTIN 22AABCU9603R1ZX</span>
+      <div class="certs">
+        <span class="pay">ISO 9001</span><span class="pay">BIS Certified</span>
+        <span class="pay">Secure checkout</span><span class="pay">30-day returns</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ OVERLAYS ============ -->
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="dr-top">
+    <h3>Your cart</h3>
+    <button class="x" data-close aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="dr-body" id="cartBody"></div>
+  <div class="dr-foot">
+    <div class="row" style="margin-bottom:14px"><span>Subtotal</span><b id="drawerSub">₹0</b></div>
+    <button class="btn btn-fill" style="width:100%" data-scroll="#checkout">Checkout
+      <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+</aside>
+
+<aside class="drawer" id="wishDrawer" aria-label="Wishlist" aria-hidden="true">
+  <div class="dr-top">
+    <h3>Wishlist</h3>
+    <button class="x" data-close aria-label="Close wishlist"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="dr-body" id="wishBody"></div>
+</aside>
+
+<aside class="drawer" id="notifDrawer" aria-label="Notifications" aria-hidden="true">
+  <div class="dr-top">
+    <h3>Notifications</h3>
+    <button class="x" data-close aria-label="Close notifications"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="dr-body">
+    <div class="li"><div class="li-img"><div class="mat mat-marble"></div></div>
+      <div class="li-info"><b>Cadence Sky is back in stock</b><span>Restock alert · 2h ago</span></div></div>
+    <div class="li"><div class="li-img"><div class="mat mat-door"></div></div>
+      <div class="li-info"><b>Order #SH-4471 dispatched</b><span>Tracking · yesterday</span></div></div>
+    <div class="li"><div class="li-img"><div class="mat mat-quartz"></div></div>
+      <div class="li-info"><b>Clearance pallet added</b><span>34% off · 3 days ago</span></div></div>
+  </div>
+</aside>
+
+<aside class="drawer" id="accDrawer" aria-label="Account" aria-hidden="true">
+  <div class="dr-top">
+    <h3>Account</h3>
+    <button class="x" data-close aria-label="Close account"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="dr-body">
+    <div style="display:flex;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--line)">
+      <div class="tav" style="width:48px;height:48px">SM</div>
+      <div><b style="display:block">Guest</b><span style="font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--ink-dim)">Not signed in</span></div>
+    </div>
+    <ul style="list-style:none;padding:0;margin:20px 0;display:grid;gap:2px">
+      <li><a href="#" style="display:block;padding:12px 14px;border-radius:10px;color:var(--ink-dim)">Orders &amp; tracking</a></li>
+      <li><a href="#" style="display:block;padding:12px 14px;border-radius:10px;color:var(--ink-dim)">Saved addresses</a></li>
+      <li><a href="#" style="display:block;padding:12px 14px;border-radius:10px;color:var(--ink-dim)">Credit account</a></li>
+      <li><a href="#" style="display:block;padding:12px 14px;border-radius:10px;color:var(--ink-dim)">Rate card (trade)</a></li>
+    </ul>
+    <button class="btn btn-fill" style="width:100%">Sign in</button>
+  </div>
+</aside>
+
+<div class="search-o" id="searchOverlay" role="dialog" aria-label="Search">
+  <div class="search-box">
+    <div class="search-in">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="sr" for="searchInput">Search products</label>
+      <input id="searchInput" placeholder="Try: matt tiles for a 12×10 bedroom under ₹60" autocomplete="off">
+      <button class="mic" id="micBtn" aria-label="Voice search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0014 0M12 17v4"/></svg>
+      </button>
+      <button class="x" data-close aria-label="Close search"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="search-hint">
+      <button class="chip" data-s="parking tiles">parking tiles</button>
+      <button class="chip" data-s="hilton door">hilton door</button>
+      <button class="chip" data-s="wash basin">wash basin</button>
+      <button class="chip" data-s="granite choukhat">granite choukhat</button>
+    </div>
+    <div class="drop" id="drop" tabindex="0" role="button">
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v13"/></svg>
+      <div style="font-size:.88rem">Visual search — drop a photo of a tile you've seen</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:.6rem;margin-top:6px;opacity:.7">Demo interface · no image is uploaded</div>
+    </div>
+    <div class="search-res" id="searchRes"></div>
+  </div>
+</div>
+
+<div class="modal" id="quickModal" role="dialog" aria-label="Quick view" aria-hidden="true">
+  <div class="modal-in">
+    <div class="modal-vis" id="qvVis"></div>
+    <div class="modal-info">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px">
+        <div>
+          <div class="card-cat" id="qvCat"></div>
+          <h3 id="qvName" style="font-size:1.5rem;margin-top:6px"></h3>
+        </div>
+        <button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="rate" id="qvRate"></div>
+      <p style="color:var(--ink-dim);font-size:.92rem;margin:0" id="qvDesc"></p>
+      <div class="price" id="qvPrice"></div>
+      <div class="swatches" id="qvSw"></div>
+      <div class="sizes" id="qvSizes"></div>
+      <div class="stock" id="qvStock"></div>
+      <button class="btn btn-fill" style="width:100%;margin-top:8px" id="qvAdd">Add to cart</button>
+    </div>
+  </div>
+</div>
+
+<button class="fab" id="fab" aria-label="Open shopping assistant">
+  <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 01-12.6 7.3L3 21l2.3-5.3A8.4 8.4 0 1121 11.5z"/></svg>
+</button>
+
+<div class="live" id="live" aria-live="polite">
+  <i class="dot" style="width:6px;height:6px;border-radius:50%;background:#3ECF8E;display:block"></i>
+  <span><b id="liveN">47</b> people viewing now</span>
+</div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script>
+(function(){
+'use strict';
+const $=(s,c)=>(c||document).querySelector(s), $$=(s,c)=>[...(c||document).querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const inr=n=>'₹'+n.toLocaleString('en-IN');
+
+/* ---------- DATA ---------- */
+const MATS=['mat-marble','mat-slate','mat-door','mat-porcelain','mat-terracotta','mat-quartz'];
+const P=[
+ {id:1,n:'2×4 Glossy — Cadence Sky',c:'Floor tile · 1200×600',p:68,o:92,u:'per sq.ft',m:'mat-marble',m2:'mat-quartz',r:4.8,rc:412,st:78,sale:1,ai:1,sw:['#EFEBE4','#D8D2C7','#C9A227'],sz:['2×4','2×2'],d:'Glazed vitrified with a gold-vein marble print. Nano-polished surface, PEI IV — rated for living rooms and light commercial floors.'},
+ {id:2,n:'Hilton Germany Steel Door',c:'Entry door · 7×3',p:18000,o:24000,u:'per unit',m:'mat-door',m2:'mat-slate',r:4.9,rc:186,st:34,sale:1,ai:1,sw:['#2B2119','#4A382A','#5E6B6F'],sz:['7×3','7×3.5'],d:'Galvanized steel skin over a PU foam core. Zero warp in monsoon, termite-proof by construction, 3-point anti-theft lock as standard.'},
+ {id:3,n:'2×2 Matt — Terrazzo Brown',c:'Floor tile · 600×600',p:42,o:0,u:'per sq.ft',m:'mat-porcelain',m2:'mat-terracotta',r:4.6,rc:298,st:92,ai:1,sw:['#FCFBF9','#E6E2DA','#B8763A'],sz:['2×2'],d:'Anti-skid matt finish with scattered brown chips. The default choice for bedrooms and rental flats — hides dust, survives mopping.'},
+ {id:4,n:'Prime Wash Basin — Square',c:'Sanitaryware · Wall hung',p:2850,o:3600,u:'per unit',m:'mat-porcelain',m2:'mat-marble',r:4.7,rc:143,st:56,sale:1,sw:['#FCFBF9','#E6E2DA'],sz:['22"','24"'],d:'Single-piece vitreous china with a concealed overflow. Wall-hung bracket and fixings included in the carton.'},
+ {id:5,n:'16×16 Parking Tile',c:'Outdoor · 400×400',p:34,o:0,u:'per sq.ft',m:'mat-slate',m2:'mat-terracotta',r:4.5,rc:521,st:96,ai:1,sw:['#3A4145','#5E6B6F','#B8763A'],sz:['16×16'],d:'Heavy-duty double-charge body rated for vehicle loads. Deep-relief anti-skid pattern that still clears water in heavy rain.'},
+ {id:6,n:'Galaxy Beige Quartz Slab',c:'Countertop · S&P series',p:340,o:410,u:'per sq.ft',m:'mat-quartz',m2:'mat-marble',r:4.9,rc:87,st:22,sale:1,ai:1,sw:['#EDE4CF','#DCCFB2','#F2EBDB'],sz:['Slab'],d:'Engineered quartz at 93% mineral content. Non-porous, so no sealing and no turmeric stains — the reason it beats granite in kitchens.'},
+ {id:7,n:'12×18 Elevation Tile',c:'Facade · High depth',p:58,o:74,u:'per sq.ft',m:'mat-terracotta',m2:'mat-slate',r:4.4,rc:167,st:41,sale:1,sw:['#B8763A','#8A5528','#5E6B6F'],sz:['12×18'],d:'Deep-relief stone-look cladding for exterior walls and boundary pillars. UV-stable pigment, no fade after monsoon cycles.'},
+ {id:8,n:'Granite Choukhat — Black',c:'Door frame · Per running ft',p:280,o:0,u:'per ft',m:'mat-slate',m2:'mat-door',r:4.8,rc:204,st:64,ai:1,sw:['#22282B','#3A4145'],sz:['4"','5"','6"'],d:'Machine-cut black granite frame, edges polished on all four faces. Replaces wooden choukhat entirely — no termite, no swelling.'}
+];
+const NEW=[
+ {id:9,n:'2×4 Matt Carving — Statuario',c:'Floor tile · 1200×600',p:76,o:0,u:'per sq.ft',m:'mat-marble',m2:'mat-porcelain',r:4.7,rc:34,st:88,nw:1,ai:1,sw:['#F3F0EA','#D8D2C7'],sz:['2×4'],d:'Soft-matt carved surface with a raised vein. Reads like honed Italian marble at a fraction of the slab cost.'},
+ {id:10,n:'Damru Wash Basin',c:'Sanitaryware · Pedestal',p:4200,o:5100,u:'per unit',m:'mat-porcelain',m2:'mat-slate',r:4.6,rc:19,st:28,nw:1,sale:1,sw:['#FCFBF9','#5E6B6F'],sz:['One size'],d:'Hourglass pedestal basin in two-tone glaze. A statement piece for guest bathrooms where the plumbing has to stay visible.'},
+ {id:11,n:'Terracotta Jali — Lattice',c:'Facade · Screen block',p:145,o:0,u:'per piece',m:'mat-terracotta',m2:'mat-door',r:4.8,rc:12,st:47,nw:1,ai:1,sw:['#B8763A','#C98A4E'],sz:['8×8','12×12'],d:'Hand-finished clay screen block. Cuts west sun and keeps airflow — the old solution that still beats every glass facade.'},
+ {id:12,n:'Ship Door — Flush Panel',c:'Interior door · 7×3',p:3500,o:4400,u:'per unit',m:'mat-door',m2:'mat-quartz',r:4.3,rc:78,st:71,nw:1,sale:1,sw:['#4A382A','#2B2119'],sz:['7×3','6.5×2.5'],d:'Solid-core flush door with a laminated finish. Budget interior option where a steel door is overkill.'}
+];
+const ALL=[...P,...NEW];
+const REVIEWS=[
+ {n:'Rakesh Verma',r:'Contractor · 14 sites',t:'Ordered 2,400 sq.ft on a Thursday, tiles were on the second floor by Saturday morning. Lot matched across every carton — I have laid enough floors to know how rare that is.'},
+ {n:'Priya Nandini',r:'Architect · Studio Verve',t:'They reserved a full batch of Cadence Sky for six weeks while my client dithered over the layout. No deposit, no chasing. That kind of patience is worth more than a discount.'},
+ {n:'Suresh Patel',r:'Homeowner · Shankar Nagar',t:'The Hilton door survived two monsoons without a single blister. My neighbour\'s teak door has already been planed twice. Costs more once, costs less overall.'},
+ {n:'Anil Kumar',r:'Site engineer · L&T sub-contract',t:'Two cartons arrived cracked. Replaced same week, no photographs demanded, nothing deducted. That single interaction is why we still buy from them.'},
+ {n:'Meena Sharma',r:'Interior designer',t:'The counter staff actually know their stock. I asked for something to match a 2011 discontinued shade and a man walked to the back and found three near-matches.'},
+ {n:'Farhan Sheikh',r:'Builder · 6 towers',t:'Rate card is posted and does not change based on the car you arrive in. For bulk buying that predictability matters more than shaving two rupees.'}
+];
+const FAQS=[
+ ['How much wastage should I add to my tile quantity?','Add 8% for a straight lay and 12% if you are laying diagonally or the room has many cuts. For a 12×10 bedroom that means roughly 130 sq.ft of tile for 120 sq.ft of floor. The assistant will calculate this for you if you give it the room dimensions.'],
+ ['Do you deliver to the site or only to the shop?','To the site, including upper floors. We run our own fleet and loaders, so delivery is typically within 48 hours inside the city and 3–4 days for district orders. Delivery is free above ₹25,000.'],
+ ['What happens if tiles arrive cracked?','Tell us within 48 hours of delivery and we replace the carton. No photographs required, no deduction from your next bill. Breakage in transit is our problem, not yours.'],
+ ['Can I get all my tiles from the same batch?','Yes — ask for lot reservation when you order. Shade varies slightly between production batches, and that variation is very visible across a large floor. We hold a single batch for your full quantity at no extra cost.'],
+ ['Is the Hilton door really made in Germany?','The engineering, tooling and quality specification are German. Assembly is Indian, which is what keeps it at ₹18,000 instead of ₹60,000. The galvanized steel and the lock hardware are imported.'],
+ ['Do you offer credit terms?','After your third order we can open a 30-day account. Bring GST registration and one trade reference — the paperwork takes about fifteen minutes at the counter.'],
+ ['Can I return tiles I did not use?','Unopened cartons come back within 30 days at full value, provided the design is still in our active range. Cut or opened cartons cannot be returned.']
+];
+
+/* ---------- STATE ---------- */
+let cart=[],wish=[];
+const find=id=>ALL.find(x=>x.id===id);
+
+/* ---------- TOASTS ---------- */
+function toast(title,sub,mat){
+  const t=document.createElement('div');
+  t.className='toast';
+  t.innerHTML=`<div class="toast-img"><div class="mat ${mat||'mat-marble'}"></div></div><div><b></b><span></span></div>`;
+  t.querySelector('b').textContent=title; t.querySelector('span').textContent=sub;
+  $('#toasts').appendChild(t);
+  requestAnimationFrame(()=>t.classList.add('in'));
+  setTimeout(()=>{t.classList.remove('in');setTimeout(()=>t.remove(),520)},4200);
+}
+
+/* ---------- CARD RENDER ---------- */
+function stars(r){
+  let h='';for(let i=1;i<=5;i++)
+    h+=`<svg viewBox="0 0 24 24" class="${i<=Math.round(r)?'':'off'}"><path d="M12 2l3 6.6 7 .9-5 4.9 1.2 7L12 18l-6.2 3.4L7 14.4l-5-4.9 7-.9z"/></svg>`;
+  return h;
+}
+function cardHTML(x){
+  const disc=x.o?Math.round((1-x.p/x.o)*100):0;
+  return `<article class="card" data-id="${x.id}">
+    <div class="card-media">
+      <div class="mat ${x.m}"></div>
+      <div class="mat ${x.m2} alt"></div>
+      <div class="skel"></div>
+      <div class="tags">
+        ${x.sale?'<span class="tag tag-sale">Sale</span>':''}
+        ${x.nw?'<span class="tag tag-new">New</span>':''}
+        ${x.ai?'<span class="tag tag-ai">◆ AI pick</span>':''}
+      </div>
+      ${disc?`<span class="ribbon">−${disc}%</span>`:''}
+      <div class="acts">
+        <button class="act" data-act="wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 000-7.8z"/></svg></button>
+        <button class="act" data-act="compare" aria-label="Compare"><svg viewBox="0 0 24 24"><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></button>
+        <button class="act" data-act="view" aria-label="Quick view"><svg viewBox="0 0 24 24"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+      </div>
+      <button class="quick" data-act="view">Quick view</button>
+    </div>
+    <div class="card-body">
+      <span class="card-cat">${x.c}</span>
+      <h3>${x.n}</h3>
+      <div class="rate"><span class="stars">${stars(x.r)}</span>${x.r} <span style="opacity:.6">(${x.rc})</span></div>
+      <div class="swatches">${x.sw.map((s,i)=>`<button class="sw${i===0?' on':''}" style="background:${s}" aria-label="Colour option ${i+1}"></button>`).join('')}</div>
+      <div class="sizes">${x.sz.map((s,i)=>`<button class="size${i===0?' on':''}">${s}</button>`).join('')}</div>
+      <div class="stock ${x.st<40?'low':''}"><span>${x.st<40?'Low stock':'In stock'}</span><span class="bar" style="--w:${x.st}%"><i></i></span></div>
+      <div class="price"><b>${inr(x.p)}</b>${x.o?`<s>${inr(x.o)}</s>`:''}<span class="unit">${x.u}</span></div>
+      <button class="atc" data-act="add">Add to cart</button>
+    </div>
+  </article>`;
+}
+$('#bestGrid').innerHTML=P.map(cardHTML).join('');
+$('#newGrid').innerHTML=NEW.map(cardHTML).join('');
+
+/* reviews + faq */
+$('#reviewRail').innerHTML=REVIEWS.map(r=>`<div class="tcard">
+  <span class="stars">${stars(5)}</span>
+  <p>${r.t}</p>
+  <div class="twho">
+    <span class="tav">${r.n.split(' ').map(w=>w[0]).join('')}</span>
+    <div><b>${r.n}</b><span>${r.r}</span></div>
+    <span class="verified"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Verified</span>
+  </div>
+</div>`).join('');
+$('#faqList').innerHTML=FAQS.map((f,i)=>`<div class="q">
+  <button class="q-btn" aria-expanded="false" aria-controls="qa${i}">${f[0]}<i></i></button>
+  <div class="q-body" id="qa${i}"><p>${f[1]}</p></div>
+</div>`).join('');
+
+/* ---------- CART ---------- */
+function addCart(id,qty){
+  const p=find(id); if(!p) return;
+  const e=cart.find(c=>c.id===id);
+  if(e) e.q+=(qty||1); else cart.push({id,q:qty||1});
+  renderCart(); toast('Added to cart',p.n,p.m);
+}
+function renderCart(){
+  const n=cart.reduce((a,c)=>a+c.q,0);
+  const b=$('#cartCount'); b.textContent=n; b.style.display=n?'grid':'none';
+  const sub=cart.reduce((a,c)=>a+find(c.id).p*c.q,0);
+  $('#drawerSub').textContent=inr(sub);
+  const body=$('#cartBody');
+  if(!cart.length){
+    body.innerHTML=`<div class="empty"><svg viewBox="0 0 24 24" stroke-linecap="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 002 1.6h9.7a2 2 0 002-1.6L23 6H6"/></svg><p>Your cart is empty.</p><p style="font-size:.85rem">Browse the catalogue to get started.</p></div>`;
+  } else {
+    body.innerHTML=cart.map(c=>{const p=find(c.id);return `<div class="li" data-id="${c.id}">
+      <div class="li-img"><div class="mat ${p.m}"></div></div>
+      <div class="li-info"><b>${p.n}</b><span>${inr(p.p)} ${p.u}</span></div>
+      <div class="qty"><button data-q="-1" aria-label="Decrease">−</button><span>${c.q}</span><button data-q="1" aria-label="Increase">+</button></div>
+    </div>`}).join('');
+  }
+  renderCheckout(sub);
+}
+let discount=0;
+function renderCheckout(sub){
+  sub=sub!==undefined?sub:cart.reduce((a,c)=>a+find(c.id).p*c.q,0);
+  const ci=$('#coItems');
+  ci.innerHTML=cart.length?cart.map(c=>{const p=find(c.id);return `<div class="li">
+    <div class="li-img"><div class="mat ${p.m}"></div></div>
+    <div class="li-info"><b>${p.n}</b><span>${c.q} × ${inr(p.p)} ${p.u}</span></div>
+    <b>${inr(p.p*c.q)}</b></div>`}).join('')
+    :`<p style="color:var(--ink-dim);font-size:.9rem;padding:20px 0">Nothing in the cart yet. Add a product above and it will appear here.</p>`;
+  const ship=sub>25000||sub===0?0:850, disc=Math.round(sub*discount);
+  const tax=Math.round((sub-disc)*0.18), tot=sub-disc+ship+tax;
+  $('#coSub').textContent=inr(sub);
+  $('#coShip').textContent=ship?inr(ship):'Free';
+  $('#coTax').textContent=inr(tax);
+  $('#coTot').textContent=inr(tot);
+  $('#coDiscRow').style.display=disc?'flex':'none';
+  $('#coDisc').textContent='−'+inr(disc);
+}
+function toggleWish(id,btn){
+  const p=find(id); if(!p) return;             // guard: ignore unknown ids
+  const i=wish.indexOf(id);
+  if(i>-1){wish.splice(i,1);btn&&btn.classList.remove('on');}
+  else{wish.push(id);btn&&btn.classList.add('on');toast('Saved to wishlist',p.n,p.m);}
+  renderWish();
+}
+function renderWish(){
+  const b=$('#wishCount'); b.textContent=wish.length; b.style.display=wish.length?'grid':'none';
+  $('#wishBody').innerHTML=wish.length?wish.map(id=>{const p=find(id);return `<div class="li">
+    <div class="li-img"><div class="mat ${p.m}"></div></div>
+    <div class="li-info"><b>${p.n}</b><span>${inr(p.p)} ${p.u}</span></div>
+    <button class="btn btn-ghost btn-sm" data-addid="${p.id}">Add</button></div>`}).join('')
+    :`<div class="empty"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 000-7.8z"/></svg><p>No saved items yet.</p></div>`;
+}
+renderWish();renderCart();
+
+/* ---------- DELEGATED CLICKS ---------- */
+document.addEventListener('click',e=>{
+  const card=e.target.closest('.card'), act=e.target.closest('[data-act]');
+  if(card&&act){
+    const id=+card.dataset.id, a=act.dataset.act;
+    if(a==='add'){addCart(id);act.textContent='Added ✓';act.classList.add('done');
+      setTimeout(()=>{act.textContent='Add to cart';act.classList.remove('done')},1600);}
+    if(a==='wish') toggleWish(id,act);
+    if(a==='view') quickView(id);
+    if(a==='compare'){const p=find(id);toast('Added to compare',p.n+' · 1 of 3',p.m);}
+    return;
+  }
+  const sw=e.target.closest('.sw');
+  if(sw){[...sw.parentElement.children].forEach(s=>s.classList.remove('on'));sw.classList.add('on');return;}
+  const sz=e.target.closest('.size');
+  if(sz){[...sz.parentElement.children].forEach(s=>s.classList.remove('on'));sz.classList.add('on');return;}
+  const addid=e.target.closest('[data-addid]');
+  if(addid){addCart(+addid.dataset.addid);return;}
+  const named=e.target.closest('[data-add]');
+  if(named){const p=ALL.find(x=>x.n.toLowerCase().includes(named.dataset.add.toLowerCase()));if(p)addCart(p.id);else toast('Added to cart',named.dataset.add,'mat-porcelain');return;}
+  const q=e.target.closest('.qty button');
+  if(q){const id=+q.closest('.li').dataset.id,c=cart.find(x=>x.id===id);
+    c.q+=+q.dataset.q; if(c.q<1)cart=cart.filter(x=>x.id!==id); renderCart();return;}
+  const sc=e.target.closest('[data-scroll]');
+  if(sc){closeAll();$(sc.dataset.scroll).scrollIntoView({behavior:RM?'auto':'smooth'});return;}
+});
+
+/* ---------- QUICK VIEW ---------- */
+function quickView(id){
+  const p=find(id);
+  $('#qvVis').innerHTML=`<div class="mat ${p.m}"></div>`;
+  $('#qvCat').textContent=p.c; $('#qvName').textContent=p.n; $('#qvDesc').textContent=p.d;
+  $('#qvRate').innerHTML=`<span class="stars">${stars(p.r)}</span>${p.r} <span style="opacity:.6">(${p.rc} reviews)</span>`;
+  $('#qvPrice').innerHTML=`<b>${inr(p.p)}</b>${p.o?`<s>${inr(p.o)}</s>`:''}<span class="unit">${p.u}</span>`;
+  $('#qvSw').innerHTML=p.sw.map((s,i)=>`<button class="sw${i===0?' on':''}" style="background:${s}" aria-label="Colour ${i+1}"></button>`).join('');
+  $('#qvSizes').innerHTML=p.sz.map((s,i)=>`<button class="size${i===0?' on':''}">${s}</button>`).join('');
+  $('#qvStock').innerHTML=`<span>${p.st<40?'Low stock':'In stock'}</span><span class="bar" style="--w:${p.st}%"><i style="width:${p.st}%"></i></span>`;
+  $('#qvAdd').onclick=()=>{addCart(id);closeAll()};
+  open$('#quickModal');
+}
+
+/* ---------- OVERLAY MGMT ---------- */
+let lastFocus=null;
+function open$(sel){
+  lastFocus=document.activeElement;
+  $('#scrim').classList.add('open');
+  const el=$(sel); el.classList.add('open'); el.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  const f=el.querySelector('input,button'); f&&setTimeout(()=>f.focus(),120);
+}
+function closeAll(){
+  $('#scrim').classList.remove('open');
+  $$('.drawer,.modal,.search-o').forEach(d=>{d.classList.remove('open');d.setAttribute('aria-hidden','true')});
+  document.body.style.overflow='';
+  lastFocus&&lastFocus.focus();
+}
+$('#scrim').addEventListener('click',closeAll);
+document.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeAll()});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeAll();return}
+  if(e.key!=='Tab')return;
+  const open=$('.drawer.open,.modal.open,.search-o.open'); if(!open)return;
+  const f=[...open.querySelectorAll('a[href],button:not([disabled]),input,select,textarea,[tabindex]:not([tabindex="-1"])')]
+    .filter(el=>el.offsetParent!==null);
+  if(!f.length)return;
+  const first=f[0],last=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+});
+$('#cartBtn').onclick=()=>open$('#cartDrawer');
+$('#wishBtn').onclick=()=>open$('#wishDrawer');
+$('#notifBtn').onclick=()=>{open$('#notifDrawer');$('#notifCount').style.display='none'};
+$('#accBtn').onclick=()=>open$('#accDrawer');
+$('#searchBtn').onclick=()=>open$('#searchOverlay');
+$('#fab').onclick=()=>{closeAll();$('#ai').scrollIntoView({behavior:RM?'auto':'smooth'});setTimeout(()=>$('#chatInput').focus(),700)};
+$('#playBtn').onclick=()=>toast('Film unavailable','Video asset not attached to this build','mat-door');
+
+/* ---------- THEME ---------- */
+const tb=$('#themeBtn'),ti=$('#themeIcon');
+tb.onclick=()=>{
+  const light=document.documentElement.dataset.theme==='light';
+  document.documentElement.dataset.theme=light?'dark':'light';
+  tb.setAttribute('aria-label',light?'Switch to light mode':'Switch to dark mode');
+  ti.innerHTML=light?'<path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/>'
+    :'<circle cx="12" cy="12" r="4.2"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/>';
+};
+
+/* ---------- NAV ---------- */
+const nav=$('#nav');
+addEventListener('scroll',()=>{
+  nav.classList.toggle('stuck',scrollY>30);
+  $('#progress').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%';
+},{passive:true});
+$$('[data-mega]').forEach(b=>{
+  b.onclick=e=>{
+    e.stopPropagation();
+    const m=$('#'+b.dataset.mega),was=m.classList.contains('open');
+    $$('.mega').forEach(x=>x.classList.remove('open'));
+    $$('[data-mega]').forEach(x=>x.setAttribute('aria-expanded','false'));
+    if(!was){m.classList.add('open');b.setAttribute('aria-expanded','true')}
+  };
+});
+document.addEventListener('click',e=>{
+  if(!e.target.closest('.nav-links')){
+    $$('.mega').forEach(m=>m.classList.remove('open'));
+    $$('[data-mega]').forEach(x=>x.setAttribute('aria-expanded','false'));
+  }
+});
+const burger=$('#burger');
+burger.onclick=()=>{
+  const o=$('#navLinks').classList.toggle('mob');
+  burger.setAttribute('aria-expanded',o);
+};
+$$('#navLinks a').forEach(a=>a.addEventListener('click',()=>{
+  $('#navLinks').classList.remove('mob');burger.setAttribute('aria-expanded','false');
+}));
+// keep mobile panel from being closed by outside-click handler on its own buttons
+$('#navLinks').addEventListener('click',e=>{if(e.target.closest('[data-mega]'))e.stopPropagation()});
+
+/* ---------- FAQ ---------- */
+$$('.q-btn').forEach(b=>{
+  b.onclick=()=>{
+    const open=b.getAttribute('aria-expanded')==='true';
+    $$('.q-btn').forEach(o=>{o.setAttribute('aria-expanded','false');o.nextElementSibling.style.maxHeight=null});
+    if(!open){b.setAttribute('aria-expanded','true');
+      b.nextElementSibling.style.maxHeight=b.nextElementSibling.scrollHeight+'px';}
+  };
+});
+
+/* ---------- REVEAL + COUNTERS + CARD LOAD ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+}),{threshold:.12,rootMargin:'0px 0px -40px'});
+$$('.reveal').forEach(e=>io.observe(e));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');setTimeout(()=>e.target.classList.add('loaded'),180);cio.unobserve(e.target)}
+}),{threshold:.1});
+$$('.card').forEach(c=>cio.observe(c));
+const nio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return; nio.unobserve(e.target);
+  const el=e.target,end=+el.dataset.count,sfx=el.dataset.suffix||'',t0=performance.now();
+  if(RM){el.textContent=end.toLocaleString('en-IN')+sfx;return}
+  (function step(t){
+    const k=Math.min((t-t0)/1500,1),v=Math.floor(end*(1-Math.pow(1-k,3)));
+    el.textContent=v.toLocaleString('en-IN')+sfx;
+    if(k<1)requestAnimationFrame(step);
+  })(t0);
+}),{threshold:.5});
+$$('[data-count]').forEach(e=>nio.observe(e));
+// hero stats are above the fold: ensure they run even if IO fires pre-layout
+setTimeout(()=>{
+  $$('[data-count]').forEach(el=>{
+    if(el.textContent!=='0')return;
+    const r=el.getBoundingClientRect();
+    if(r.top<innerHeight&&r.bottom>0){
+      const end=+el.dataset.count,sfx=el.dataset.suffix||'',t0=performance.now();
+      if(RM){el.textContent=end.toLocaleString('en-IN')+sfx;return}
+      (function step(t){const k=Math.min((t-t0)/1500,1);
+        el.textContent=Math.floor(end*(1-Math.pow(1-k,3))).toLocaleString('en-IN')+sfx;
+        if(k<1)requestAnimationFrame(step);})(t0);
+    }
+  });
+},300);
+
+/* ---------- RIPPLE + MAGNETIC ---------- */
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.btn'); if(!b||RM)return;
+  const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height),s=document.createElement('span');
+  s.className='ripple';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;
+  b.appendChild(s);setTimeout(()=>s.remove(),640);
+});
+if(!RM&&matchMedia('(hover:hover)').matches){
+  document.body.classList.add('has-pointer');
+  $$('.btn,.ico,.fab').forEach(el=>{
+    el.addEventListener('mousemove',e=>{
+      const r=el.getBoundingClientRect();
+      el.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.22}px,${(e.clientY-r.top-r.height/2)*.28}px)`;
+    });
+    el.addEventListener('mouseleave',()=>{el.style.transform=''});
+  });
+  addEventListener('mousemove',e=>{
+    document.documentElement.style.setProperty('--mx',e.clientX+'px');
+    document.documentElement.style.setProperty('--my',e.clientY+'px');
+  },{passive:true});
+  $$('.feat').forEach(f=>f.addEventListener('mousemove',e=>{
+    const r=f.getBoundingClientRect();
+    f.style.setProperty('--fx',(e.clientX-r.left)+'px');
+    f.style.setProperty('--fy',(e.clientY-r.top)+'px');
+  }));
+}
+
+/* ---------- SHOWCASE ---------- */
+const scv=$('#scVisual'),sco=$('#scObj');
+sco.onclick=()=>scv.classList.toggle('burst');
+if(!RM&&matchMedia('(hover:hover)').matches){
+  scv.addEventListener('mousemove',e=>{
+    if(scv.classList.contains('burst'))return;
+    const r=scv.getBoundingClientRect();
+    const rx=((e.clientY-r.top)/r.height-.5)*-16, ry=((e.clientX-r.left)/r.width-.5)*16;
+    sco.style.transform=`perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) translateZ(24px)`;
+  });
+  scv.addEventListener('mouseleave',()=>{sco.style.transform=''});
+}
+const SC={
+  door:{e:'Hilton Germany · One Click',t:'Galvanized steel entry door',m:'mat-door',
+    d:'German-engineered, made for Indian monsoons. Zero warp, zero termite, zero rust — the reason it costs more than the plywood door your carpenter will recommend.',
+    s:[['Price','₹18,000'],['Sizes','7×3 · 7×3.5 · custom'],['Core','PU foam, 45kg/m³'],['Warranty','10 years finish']]},
+  tile:{e:'Morbi line · Cadence series',t:'2×4 glazed vitrified tile',m:'mat-marble',
+    d:'Nine millimetres of double-charged body under a nano-polished glaze. The vein runs through the print, not the body — so a chip shows white, which is why we only recommend it above ground level.',
+    s:[['Price','₹68 / sq.ft'],['Size','1200×600mm'],['Wear rating','PEI IV'],['Water absorb.','< 0.5%']]},
+  stone:{e:'Quarry direct · Rajasthan',t:'Black granite slab',m:'mat-slate',
+    d:'Cut and polished in-house so we control the thickness. Natural stone means every slab differs — come to the yard and pick the one you want rather than ordering blind.',
+    s:[['Price','₹280 / sq.ft'],['Thickness','18mm · 20mm'],['Finish','Mirror · leather · flamed'],['Lead time','4–6 days']]}
+};
+$$('.sc-tab').forEach(t=>t.onclick=()=>{
+  $$('.sc-tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+  const d=SC[t.dataset.sc];scv.classList.remove('burst');
+  $('#scEyebrow').textContent=d.e;$('#scTitle').textContent=d.t;$('#scDesc').textContent=d.d;
+  sco.innerHTML=`<div class="mat ${d.m}"></div>`;
+  $('#scSpecs').innerHTML=d.s.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('');
+});
+
+/* ---------- BEFORE/AFTER ---------- */
+const ba=$('#ba');let dragging=false;
+function setSplit(cx){
+  const r=ba.getBoundingClientRect();
+  const pct=Math.max(0,Math.min(100,((cx-r.left)/r.width)*100));
+  ba.style.setProperty('--split',pct+'%');ba.setAttribute('aria-valuenow',Math.round(pct));
+}
+ba.addEventListener('pointerdown',e=>{dragging=true;ba.setPointerCapture(e.pointerId);setSplit(e.clientX)});
+ba.addEventListener('pointermove',e=>{if(dragging)setSplit(e.clientX)});
+ba.addEventListener('pointerup',()=>dragging=false);
+ba.addEventListener('keydown',e=>{
+  const cur=+ba.getAttribute('aria-valuenow');
+  if(e.key==='ArrowLeft'){e.preventDefault();ba.style.setProperty('--split',Math.max(0,cur-4)+'%');ba.setAttribute('aria-valuenow',Math.max(0,cur-4))}
+  if(e.key==='ArrowRight'){e.preventDefault();ba.style.setProperty('--split',Math.min(100,cur+4)+'%');ba.setAttribute('aria-valuenow',Math.min(100,cur+4))}
+});
+
+/* ---------- CHAT (scripted demo) ---------- */
+const body=$('#chatBody');
+function say(txt,me){
+  const d=document.createElement('div');d.className='msg '+(me?'me':'bot');d.textContent=txt;
+  body.appendChild(d);body.scrollTop=body.scrollHeight;
+}
+function reply(q){
+  const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';
+  body.appendChild(t);body.scrollTop=body.scrollHeight;
+  setTimeout(()=>{
+    t.remove();
+    const s=q.toLowerCase();let a;
+    if(/\d+\s*[x×*]\s*\d+/.test(s)){
+      const m=s.match(/(\d+)\s*[x×*]\s*(\d+)/),area=+m[1]*+m[2],w=Math.ceil(area*1.08);
+      a=`${m[1]}×${m[2]} = ${area} sq.ft. Wastage ke saath ${w} sq.ft lijiye. 2×2 matt (₹42/sq.ft) mein ${Math.ceil(w/16)} cartons — total lagbhag ${inr(w*42)}. Lot reserve kar doon?`;
+    } else if(s.includes('door')||s.includes('hilton')){
+      a='Hilton Germany 7×3 galvanized steel door ₹18,000 hai — frame aur 3-point lock included. 7×3.5 ₹19,500. Fitting site pe humari team karti hai, ₹1,200 extra.';
+    } else if(s.includes('bathroom')){
+      a='Standard 5×7 bathroom: floor ke liye 2×2 anti-skid ~38 sq.ft, wall 7ft height tak ~168 sq.ft 12×18. Total lagbhag ₹9,800 tiles ka. Basin aur WC alag.';
+    } else if(s.includes('rate')||s.includes('price')||s.includes('kitna')){
+      a='Rate card khula hai — 2×4 glossy ₹68, 2×2 matt ₹42, parking ₹34, quartz ₹340 per sq.ft. 500 sq.ft se upar trade rate apne aap lag jaata hai.';
+    } else if(s.includes('delivery')||s.includes('deliver')){
+      a='City mein 48 hours, district 3–4 din. ₹25,000 se upar delivery free, upper floors included. Site address aur PIN bata dijiye, main check kar leta hoon.';
+    } else {
+      a='Samajh gaya. Room ka size (feet mein) aur kaunsa material chahiye — tiles, sanitary, granite ya door — bata dijiye, main exact quantity aur cost nikal deta hoon.';
+    }
+    say(a);
+  },820+Math.random()*500);
+}
+function send(){
+  const v=$('#chatInput').value.trim();if(!v)return;
+  say(v,true);$('#chatInput').value='';reply(v);
+}
+$('#chatSend').onclick=send;
+$('#chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
+$$('.chip[data-q]').forEach(c=>c.onclick=()=>{say(c.dataset.q,true);reply(c.dataset.q)});
+
+/* ---------- SEARCH ---------- */
+const sres=$('#searchRes');
+function runSearch(q){
+  q=q.toLowerCase().trim();
+  if(!q){sres.innerHTML='';return}
+  let hits=ALL.filter(p=>(p.n+' '+p.c+' '+p.d).toLowerCase().includes(q));
+  const price=q.match(/(?:under|below|<)\s*₹?\s*(\d+)/);
+  if(price)hits=ALL.filter(p=>p.p<=+price[1]);
+  if(!hits.length)hits=ALL.slice(0,3);
+  sres.innerHTML=`<div style="font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--hilton);margin-bottom:4px">${hits.length} matches · interpreted as "${q}"</div>`
+   +hits.slice(0,6).map(p=>`<button class="sres" data-addid="${p.id}">
+     <span class="sres-img"><span class="mat ${p.m}"></span></span>
+     <span style="flex:1;text-align:left"><b style="display:block;font-size:.9rem">${p.n}</b>
+     <span style="font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--ink-dim)">${p.c}</span></span>
+     <b>${inr(p.p)}</b></button>`).join('');
+}
+$('#searchInput').addEventListener('input',e=>runSearch(e.target.value));
+$$('.chip[data-s]').forEach(c=>c.onclick=()=>{$('#searchInput').value=c.dataset.s;runSearch(c.dataset.s)});
+$('#micBtn').onclick=function(){
+  this.classList.add('rec');
+  setTimeout(()=>{this.classList.remove('rec');$('#searchInput').value='parking tiles under 40';runSearch('parking tiles under 40')},1700);
+};
+const drop=$('#drop');
+['dragover','dragenter'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+drop.addEventListener('drop',()=>{runSearch('marble look glossy');toast('Visual search','3 close matches found','mat-marble')});
+drop.onclick=()=>{runSearch('marble look glossy');toast('Visual search','3 close matches found','mat-marble')};
+
+/* ---------- COUPON / PIN ---------- */
+$('#couponBtn').onclick=()=>{
+  const v=$('#coupon').value.trim().toUpperCase();
+  if(v==='MONSOON15'){discount=.15;renderCheckout();toast('Coupon applied','MONSOON15 · 15% off','mat-terracotta')}
+  else toast('Coupon not valid','Try MONSOON15','mat-slate');
+};
+$('#pinBtn').onclick=()=>{
+  const v=$('#pin').value.trim();
+  $('#shipMsg').textContent=v.length===6
+    ?`Delivers to ${v} in 2 working days · free above ₹25,000`
+    :'Enter a 6-digit PIN code.';
+};
+$('#nform').onsubmit=e=>{e.preventDefault();$('#nmsg').textContent='Subscribed. First edition arrives Wednesday.';e.target.reset()};
+
+/* ---------- COUNTDOWN ---------- */
+const end=Date.now()+(2*864e5+14*36e5+36*6e4);
+setInterval(()=>{
+  let d=Math.max(0,end-Date.now());
+  const D=Math.floor(d/864e5);d%=864e5;const H=Math.floor(d/36e5);d%=36e5;
+  const M=Math.floor(d/6e4);const S=Math.floor((d%6e4)/1e3);
+  const z=n=>String(n).padStart(2,'0');
+  $('#tD').textContent=z(D);$('#tH').textContent=z(H);$('#tM').textContent=z(M);$('#tS').textContent=z(S);
+},1000);
+
+/* ---------- LIVE COUNTER + PURCHASE PINGS ---------- */
+setTimeout(()=>{$('#live').classList.add('in');$('#fab').classList.add('in')},2200);
+setInterval(()=>{$('#liveN').textContent=42+Math.floor(Math.random()*22)},5200);
+const CITIES=['Raipur','Bhilai','Durg','Bilaspur','Rajnandgaon','Korba'];
+function ping(){
+  const p=ALL[Math.floor(Math.random()*ALL.length)],c=CITIES[Math.floor(Math.random()*CITIES.length)];
+  toast(p.n,`Ordered from ${c} · ${2+Math.floor(Math.random()*40)} min ago`,p.m);
+  setTimeout(ping,14000+Math.random()*16000);
+}
+setTimeout(ping,9000);
+
+/* ---------- PARTICLES ---------- */
+if(!RM){
+  const cv=$('#particles'),cx=cv.getContext('2d');let ps=[],W,H;
+  function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;
+    ps=Array.from({length:Math.min(48,Math.round(W/26))},()=>({
+      x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.4,
+      vx:(Math.random()-.5)*.16,vy:-Math.random()*.22-.05,a:Math.random()*.5+.12}));}
+  size();addEventListener('resize',size);
+  (function loop(){
+    cx.clearRect(0,0,W,H);
+    ps.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.y<-10){p.y=H+10;p.x=Math.random()*W}
+      if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10;
+      cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);
+      cx.fillStyle=`rgba(201,162,39,${p.a})`;cx.fill();
+    });
+    requestAnimationFrame(loop);
+  })();
+}
+
+/* ---------- LIGHT STREAKS ---------- */
+if(!RM){
+  function streak(el,delay){
+    setInterval(()=>{
+      el.style.cssText='opacity:0;top:'+(15+Math.random()*70)+'%;left:-140px;transition:none';
+      requestAnimationFrame(()=>{
+        el.style.transition='transform 1.7s cubic-bezier(.4,0,.2,1),opacity 1.7s';
+        el.style.opacity='.85';el.style.transform='translateX(calc(100% + 620px))';
+        setTimeout(()=>el.style.opacity='0',1400);
+      });
+    },5200+delay);
+  }
+  streak($('#streak1'),0);streak($('#streak2'),2600);
+}
+
+/* ---------- HERO PARALLAX ---------- */
+if(!RM&&matchMedia('(hover:hover)').matches){
+  const stage=$('#stage'),mesh=$('#mesh');
+  addEventListener('mousemove',e=>{
+    const x=(e.clientX/innerWidth-.5),y=(e.clientY/innerHeight-.5);
+    stage.style.transform=`translate3d(${x*22}px,${y*18}px,0)`;
+    mesh.style.transform=`translate3d(${x*-30}px,${y*-22}px,0)`;
+  },{passive:true});
+}
+
+/* ---------- THREE.JS HERO ---------- */
+function initThree(){
+  if(window.__3d)return; 
+  if(typeof THREE==='undefined'||RM)return;
+  window.__3d=1;
+  const host=$('#three');
+  let rend;
+  try{rend=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){return}
+  const scene=new THREE.Scene();
+  const cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,0,7.2);
+  rend.setPixelRatio(Math.min(devicePixelRatio,2));
+  function fit(){const s=host.clientWidth;rend.setSize(s,s,false);cam.aspect=1;cam.updateProjectionMatrix()}
+  host.appendChild(rend.domElement);fit();addEventListener('resize',fit);
+  $('#stageFallback').style.display='none';
+
+  // procedural marble-veined tile texture
+  const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d');
+  const bg=g.createLinearGradient(0,0,512,512);
+  bg.addColorStop(0,'#F4F1EB');bg.addColorStop(.5,'#DCD6CB');bg.addColorStop(1,'#F7F4EF');
+  g.fillStyle=bg;g.fillRect(0,0,512,512);
+  for(let i=0;i<16;i++){
+    g.beginPath();g.moveTo(Math.random()*512,-20);
+    let x=Math.random()*512;
+    for(let y=0;y<532;y+=26){x+=(Math.random()-.5)*54;g.lineTo(x,y)}
+    g.strokeStyle=i%3===0?'rgba(184,118,58,.34)':'rgba(120,120,128,.16)';
+    g.lineWidth=Math.random()*3.4+.5;g.stroke();
+  }
+  const tex=new THREE.CanvasTexture(c);tex.anisotropy=4;
+
+  const slab=new THREE.Mesh(
+    new THREE.BoxGeometry(3.5,3.5,.16),
+    [new THREE.MeshStandardMaterial({color:0xD9D3C8,roughness:.55,metalness:.05}),
+     new THREE.MeshStandardMaterial({color:0xD9D3C8,roughness:.55,metalness:.05}),
+     new THREE.MeshStandardMaterial({color:0xD9D3C8,roughness:.55,metalness:.05}),
+     new THREE.MeshStandardMaterial({color:0xD9D3C8,roughness:.55,metalness:.05}),
+     new THREE.MeshStandardMaterial({map:tex,roughness:.12,metalness:.32}),
+     new THREE.MeshStandardMaterial({color:0xB8B2A6,roughness:.8})]
+  );
+  slab.rotation.set(-.30,-.42,.05);
+  scene.add(slab);
+
+  const ring=new THREE.Mesh(
+    new THREE.TorusGeometry(2.95,.012,10,120),
+    new THREE.MeshBasicMaterial({color:0xC9A227,transparent:true,opacity:.42})
+  );
+  ring.rotation.x=Math.PI/2.05;scene.add(ring);
+
+  scene.add(new THREE.AmbientLight(0xffffff,.55));
+  const key=new THREE.DirectionalLight(0xfff4e2,1.5);key.position.set(4,5,6);scene.add(key);
+  const rim=new THREE.PointLight(0xB8763A,2.6,16);rim.position.set(-4,-2,3);scene.add(rim);
+  const top=new THREE.PointLight(0xC9A227,1.5,14);top.position.set(2,4,-3);scene.add(top);
+
+  let mx=0,my=0;
+  addEventListener('mousemove',e=>{mx=(e.clientX/innerWidth-.5);my=(e.clientY/innerHeight-.5)},{passive:true});
+  let vis=true;
+  new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(host);
+  (function tick(t){
+    requestAnimationFrame(tick);
+    if(!vis)return;
+    slab.rotation.y+=.0034;
+    slab.rotation.x+=(-.30+my*.20-slab.rotation.x)*.05;
+    slab.position.y=Math.sin(t*.00075)*.13;
+    ring.rotation.z+=.0016;
+    ring.position.y=slab.position.y;
+    cam.position.x+=(mx*.85-cam.position.x)*.045;
+    cam.position.y+=(-my*.65-cam.position.y)*.045;
+    cam.lookAt(0,0,0);
+    rend.render(scene,cam);
+  })(0);
+}
+if(document.readyState==='complete')initThree();
+else addEventListener('load',initThree);
+setTimeout(initThree,2500);   // don't wait on a slow CDN
+})();
+</script>
+</body>
+</html>
